@@ -1,5 +1,5 @@
-# slice.yaml: BREAD Slice manifest, schema 2.0 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.0'
+# slice.yaml: BREAD Slice manifest, schema 2.1 (bread-infra spec/slice/slice-manifest-spec.md)
+schema_version: '2.1'
 id: slice-aoem
 name: Atlas Scientific OEM Carrier
 summary: Isolated carrier for Atlas Scientific OEM modules (pH, DO, EC, ORP) with ADM3260 I2C isolation.
@@ -13,7 +13,12 @@ hardware:
     dimensions: 100.116mm x 144.894mm
     thickness: 1.6mm
   mounting:
-    pattern: null
+    pattern: slice-L-v0
+  exceptions:
+  - item: outline
+    reason: board is 100.116 x 144.894, 0.116 over the L outline (within the case's 0.3 clearance)
+  - item: holes
+    reason: the L holes drifted off the 5 mm inset with the outline; the case puts its bosses at the board's holes
   mcu:
     form_factor: nano
 interfaces:

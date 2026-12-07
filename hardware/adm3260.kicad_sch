@@ -4017,7 +4017,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0acf2073-5727-46d1-be07-90a0910384df")
-		(property "Reference" "C7"
+		(property "Reference" "C37"
 			(at 86.36 102.8635 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4089,7 +4089,7 @@
 					(unit 1)
 				)
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/31f790ce-28bb-47aa-a3c4-d1385ff46454"
-					(reference "C7")
+					(reference "C37")
 					(unit 1)
 				)
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"

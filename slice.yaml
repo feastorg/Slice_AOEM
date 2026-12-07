@@ -21,6 +21,7 @@ hardware:
     reason: the L holes drifted off the 5 mm inset with the outline; the case puts its bosses at the board's holes
   mcu:
     form_factor: nano
+  core: v1
 interfaces:
   host:
     address_default: null

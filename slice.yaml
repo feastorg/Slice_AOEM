@@ -1,5 +1,5 @@
-# slice.yaml: BREAD Slice manifest, schema 2.1 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.1'
+# slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
+schema_version: '2.2'
 id: slice-aoem
 name: Atlas Scientific OEM Carrier
 summary: Isolated carrier for Atlas Scientific OEM modules (pH, DO, EC, ORP) with ADM3260 I2C isolation.
@@ -21,6 +21,7 @@ hardware:
     reason: the L holes drifted off the 5 mm inset with the outline; the case puts its bosses at the board's holes
   mcu:
     form_factor: nano
+  core: v1
 interfaces:
   host:
     address_default: null

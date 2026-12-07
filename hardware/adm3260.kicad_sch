@@ -1705,7 +1705,7 @@
 		)
 		(uuid "1f13490d-c7f2-47e0-b04c-d4dd7e592a23")
 	)
-	(text "- 10 µF ±10% 6.3V Ceramic Capacitor X7R 0805\n- 0.1 µF ±10% 16V Ceramic Capacitor X7R 0402 (1005 Metric)\n- Resistor, 0603, 1%, 10 kΩ"
+	(text "- 10u 16V X5R ceramic, 0805\n- 100n 50V X7R ceramic, 0603\n- Resistor, 0603, 1%, 10 kΩ"
 		(exclude_from_sim no)
 		(at 61.214 145.542 0)
 		(effects
@@ -3840,15 +3840,14 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 218.44 76.1935 0)
+		(property "Value" "100n 50V X7R"
+			(at 215.9 67.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
@@ -3934,15 +3933,14 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 81.28 71.1135 0)
+		(property "Value" "100n 50V X7R"
+			(at 78.74 63.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
@@ -4017,7 +4015,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0acf2073-5727-46d1-be07-90a0910384df")
-		(property "Reference" "C7"
+		(property "Reference" "C37"
 			(at 86.36 102.8635 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4028,15 +4026,14 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10u"
-			(at 86.36 105.4035 0)
+		(property "Value" "10u 16V X5R"
+			(at 83.82 96.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -4089,7 +4086,7 @@
 					(unit 1)
 				)
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/31f790ce-28bb-47aa-a3c4-d1385ff46454"
-					(reference "C7")
+					(reference "C37")
 					(unit 1)
 				)
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
@@ -4411,15 +4408,14 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10u"
-			(at 90.17 71.1135 0)
+		(property "Value" "10u 16V X5R"
+			(at 87.63 62.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -4504,15 +4500,14 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10u"
-			(at 208.28 76.1935 0)
+		(property "Value" "10u 16V X5R"
+			(at 205.74 68.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -4946,15 +4941,14 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 208.28 99.0535 0)
+		(property "Value" "100n 50V X7R"
+			(at 205.74 91.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
@@ -5040,15 +5034,14 @@
 				(justify right)
 			)
 		)
-		(property "Value" "10u"
-			(at 218.44 99.0535 0)
+		(property "Value" "10u 16V X5R"
+			(at 215.9 90.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -5229,15 +5222,14 @@
 				(justify right)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 77.47 105.4035 0)
+		(property "Value" "100n 50V X7R"
+			(at 74.93 97.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"

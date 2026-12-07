@@ -3907,7 +3907,7 @@
 			(uuid "47200969-7892-4fc3-971c-784cb4f00da3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_KML_CUSTOM_MODELS}/RS_20_ADI.step"
+		(model "${KMLIB_LOCAL}/3dmodels/IC_SMD.3dshapes/RS_20_ADI.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5448,7 +5448,7 @@
 			(uuid "68bda80f-f4ed-4274-bc9a-1b42fa799b99")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_KML_CUSTOM_MODELS}/RS_20_ADI.step"
+		(model "${KMLIB_LOCAL}/3dmodels/IC_SMD.3dshapes/RS_20_ADI.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22392,7 +22392,7 @@
 			(uuid "d902138b-322c-4894-b467-c5232cea2f55")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_KML_CUSTOM_MODELS}/RS_20_ADI.step"
+		(model "${KMLIB_LOCAL}/3dmodels/IC_SMD.3dshapes/RS_20_ADI.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26811,7 +26811,7 @@
 			(uuid "7fa84a45-953a-49ca-935d-ae21e263fdd0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_KML_CUSTOM_MODELS}/RS_20_ADI.step"
+		(model "${KMLIB_LOCAL}/3dmodels/IC_SMD.3dshapes/RS_20_ADI.step"
 			(offset
 				(xyz 0 0 0)
 			)

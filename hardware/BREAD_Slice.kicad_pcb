@@ -1980,6 +1980,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d27fc16-1820-470b-8108-a1985f80a463")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/fbb280ce-0865-4d88-9038-a4bcd8e00ab8")
 		(sheetname "/ADM3260 I2C Isolator3/")
@@ -3988,6 +4000,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a4bd0ec-f3ec-4439-8586-ba9c92e0e3a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/07c102e7-2da2-4c3c-8fd3-57013c7854fb/fbb280ce-0865-4d88-9038-a4bcd8e00ab8")
 		(sheetname "/ADM3260 I2C Isolator2/")
@@ -5529,6 +5553,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb7653a1-479f-4d26-8615-2278aade5ab4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/28e5773d-0bff-4329-9e36-26c473c3abe9/fbb280ce-0865-4d88-9038-a4bcd8e00ab8")
 		(sheetname "/ADM3260 I2C Isolator4/")
@@ -6931,6 +6967,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17325f3b-7be4-4998-9ea6-82f462105c10")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/31f790ce-28bb-47aa-a3c4-d1385ff46454/09d61cfa-359f-48a1-93a0-afb1f40cafaa")
 		(sheetname "/ADM3260 I2C Isolator1/")
@@ -7343,6 +7391,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "618f8556-2421-4e27-9561-4d40a3b04c31")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/09d61cfa-359f-48a1-93a0-afb1f40cafaa")
 		(sheetname "/ADM3260 I2C Isolator3/")
@@ -7543,6 +7603,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6fa6c6d-5633-4efc-aa54-0e117ec92e34")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/072f2446-464a-4080-91d9-7ff51d11942e")
 		(sheetname "/ADM3260 I2C Isolator3/")
@@ -7736,6 +7808,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "cbc9c9b0-62b2-4f31-b9c4-a96438e44215")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc5593c0-f685-4b8b-9c1a-a01da670b47f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9079,6 +9163,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "df28e49d-324e-4d7a-8259-cb2f3b322d39")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9af3744a-90e7-40f7-a48a-061f6bc46249")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11477,6 +11573,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "576785e8-70fa-413d-b11d-f8140516b4e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/2ad39d9b-d78c-4854-a0a0-18e306989d9e")
 		(sheetname "/ADM3260 I2C Isolator3/")
@@ -12612,6 +12720,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9941cab0-3c45-4876-97b6-8d4152a1a4e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/28e5773d-0bff-4329-9e36-26c473c3abe9/c018a1e6-2815-4593-ac47-4f868d70e20f")
 		(sheetname "/ADM3260 I2C Isolator4/")
@@ -13637,6 +13757,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0716K2L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54dc1d30-0fa9-4ee2-9554-e7259ed853c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/28e5773d-0bff-4329-9e36-26c473c3abe9/bb688366-a63a-4605-b67d-ade06582a8f5")
 		(sheetname "/ADM3260 I2C Isolator4/")
@@ -14509,6 +14641,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1149fc27-d8fc-433a-8c9f-23cb2f94181d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf490250-7be4-4a68-98c9-8866e706b2b0")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15509,6 +15653,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18df0cf8-651e-4d8b-8b7a-ced14433a877")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/07c102e7-2da2-4c3c-8fd3-57013c7854fb/072f2446-464a-4080-91d9-7ff51d11942e")
 		(sheetname "/ADM3260 I2C Isolator2/")
@@ -15702,6 +15858,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2ad0d128-6b69-445a-a398-06aa0d874851")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f8b5021-1b10-4c6c-96c1-d0fff512c5e1")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16771,6 +16939,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "241d6a08-f9c7-4d48-85f0-30702ab41fd1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/28e5773d-0bff-4329-9e36-26c473c3abe9/d5177cea-3708-4f82-935a-bfbdec7c282f")
 		(sheetname "/ADM3260 I2C Isolator4/")
@@ -16972,6 +17152,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ff9d779-6f95-4e58-9d59-6c678f765dec")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/28e5773d-0bff-4329-9e36-26c473c3abe9/ac4f0ee8-ca95-437a-8701-43e56fd302cc")
 		(sheetname "/ADM3260 I2C Isolator4/")
@@ -17165,6 +17357,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "89bb5b5d-4f73-4a22-974d-1d83a614c89f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15d151ed-9072-405f-8e49-6c2d6b86c282")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18875,6 +19079,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb870578-55bf-4043-ab41-511f213f737f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/07c102e7-2da2-4c3c-8fd3-57013c7854fb/ac4f0ee8-ca95-437a-8701-43e56fd302cc")
 		(sheetname "/ADM3260 I2C Isolator2/")
@@ -19076,6 +19292,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2c46edb-dd75-478b-88a4-a1f8708e13b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/07c102e7-2da2-4c3c-8fd3-57013c7854fb/c018a1e6-2815-4593-ac47-4f868d70e20f")
 		(sheetname "/ADM3260 I2C Isolator2/")
@@ -19269,6 +19497,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "09fca08f-5699-44a7-aeb0-761b49236d2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "441f7f94-7b91-48d2-9686-cb5590d3a679")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19702,6 +19942,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a937de2-0121-440a-9959-f44d8791ed05")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/d3462741-4eb3-4ef1-9822-e5d81b72e3c5")
 		(sheetname "/ADM3260 I2C Isolator3/")
@@ -19896,6 +20148,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ac96abc6-4adb-4764-b963-98c049e65211")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3614a72-dfb1-4cd1-b644-6fb8105d993f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20104,6 +20368,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f38525d-07b8-4557-bcc8-232bcfece116")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/07c102e7-2da2-4c3c-8fd3-57013c7854fb/4b588926-a09f-473e-bafb-b8c6169554f3")
 		(sheetname "/ADM3260 I2C Isolator2/")
@@ -20298,6 +20574,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "190a4193-6963-433e-b977-f8379e8f50df")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af4d93f0-9be3-4c7c-8ddb-2ecc68369f59")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21250,6 +21538,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d062831e-6246-4e3d-a8ef-febad165a0de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/28e5773d-0bff-4329-9e36-26c473c3abe9/09d61cfa-359f-48a1-93a0-afb1f40cafaa")
 		(sheetname "/ADM3260 I2C Isolator4/")
@@ -21443,6 +21743,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d21267dd-9973-49a9-8ecf-f11e5f027d8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af0cbdd7-e2e9-45eb-b5a6-7fee4009e887")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21868,6 +22180,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "40c4a6c9-62c1-4a96-b36b-ce3a4952be53")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d96c430-b475-4459-b157-71f2be84e370")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24069,6 +24393,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21e39c0f-141e-444e-9321-8b45f72e7311")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/31f790ce-28bb-47aa-a3c4-d1385ff46454/2ad39d9b-d78c-4854-a0a0-18e306989d9e")
 		(sheetname "/ADM3260 I2C Isolator1/")
@@ -24262,6 +24598,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "44c753bf-7339-44b7-a07e-9aaff24893c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54a330ec-67d5-405a-88c6-5490e1674d1c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24688,6 +25036,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "00a02311-ce5d-47bf-a489-45dd726bb2ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1edc9535-1c60-4c2b-ad1b-10af9b2a2acb")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25204,6 +25564,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "210f4d7c-b0e6-4c26-8711-1ecd19fbfe62")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/31f790ce-28bb-47aa-a3c4-d1385ff46454/fbb280ce-0865-4d88-9038-a4bcd8e00ab8")
 		(sheetname "/ADM3260 I2C Isolator1/")
@@ -25616,6 +25988,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0716K2L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a6b04c9-e3a8-426d-9680-55d21342405f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/07c102e7-2da2-4c3c-8fd3-57013c7854fb/bb688366-a63a-4605-b67d-ade06582a8f5")
 		(sheetname "/ADM3260 I2C Isolator2/")
@@ -25810,6 +26194,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "487b6729-5b39-47b2-ba5f-ba110b8bd3cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c896a763-9277-4379-8815-7bf299f38906")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28051,6 +28447,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9ce356c-22b4-407d-920f-86cd017a021e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/d5177cea-3708-4f82-935a-bfbdec7c282f")
 		(sheetname "/ADM3260 I2C Isolator3/")
@@ -28463,6 +28871,18 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0716K2L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1516d89e-a9bc-449f-9c8a-a7c79797fc12")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/31f790ce-28bb-47aa-a3c4-d1385ff46454/bb688366-a63a-4605-b67d-ade06582a8f5")
 		(sheetname "/ADM3260 I2C Isolator1/")
@@ -28656,6 +29076,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "97d0d7f3-f737-43d2-9b4b-958c9a67b3ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e93cb537-4f6a-42d6-970c-e7096be5567e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28864,6 +29296,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c9b6871-14e5-4524-8009-76ba2892cf70")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/ac4f0ee8-ca95-437a-8701-43e56fd302cc")
 		(sheetname "/ADM3260 I2C Isolator3/")
@@ -29064,6 +29508,18 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3f433423-112d-493e-b3e5-9d5eef552e2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/31f790ce-28bb-47aa-a3c4-d1385ff46454/c018a1e6-2815-4593-ac47-4f868d70e20f")
 		(sheetname "/ADM3260 I2C Isolator1/")
@@ -29257,6 +29713,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d0b418e7-10af-4428-a34f-fdc08779d1ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0716K2L"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "515caaac-2ffe-4e63-a385-d99074b9e155")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29895,6 +30363,18 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "af80c6a9-8c37-42fd-89d4-8815c2ae0243")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b9fb61d-e5b7-4900-a884-04b616b8b043")
 			(effects
 				(font
 					(size 1.27 1.27)

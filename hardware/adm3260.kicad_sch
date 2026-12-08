@@ -3888,6 +3888,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 215.9 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "da7ee597-2864-4889-8536-a1b674983044")
 		)
@@ -3971,6 +3982,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 78.74 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 78.74 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4279,6 +4301,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 49.53 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "031c092d-b61c-44cf-8ba3-bff89c10c0f4")
 		)
@@ -4364,6 +4397,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 185.42 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-0710KL"
 			(at 185.42 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5022,6 +5066,17 @@
 				)
 			)
 		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 205.74 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e1f68c69-8c03-4d3c-83b5-a85c6f85cfd3")
 		)
@@ -5221,6 +5276,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0716K2L"
+			(at 185.42 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "79aae8c5-7b2c-48b5-abd2-aaea4464e616")
 		)
@@ -5304,6 +5370,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 74.93 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
 			(at 74.93 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -5398,6 +5475,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 255.27 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
 			(at 255.27 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -5591,6 +5679,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-074K7L"
+			(at 39.37 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1a282fb9-9780-4f94-b398-0ced1a207f08")
 		)
@@ -5764,6 +5863,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 245.11 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-074K7L"
 			(at 245.11 77.47 0)
 			(hide yes)
 			(show_name no)

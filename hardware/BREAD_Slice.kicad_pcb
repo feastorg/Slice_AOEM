@@ -7,6 +7,11 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "BREAD Slice / Atlas Scientific OEM Carrier / SLC_AOEM")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
@@ -32867,8 +32872,8 @@
 			)
 		)
 	)
-	(gr_text "BREAD Slice\nAtlas Sci\nOEM\nSLC_AOEM\nR1 11-2026"
-		(at 63.58 145.49 270)
+	(gr_text "BREAD Slice\nAtlas Sci\nOEM\nSLC_AOEM\nG3 r1 12-2026"
+		(at 62 90 0)
 		(layer "F.SilkS")
 		(uuid "5abfd3cf-8b82-409d-b0dd-ab0b45a460bd")
 		(effects

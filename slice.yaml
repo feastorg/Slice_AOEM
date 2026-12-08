@@ -19,6 +19,38 @@ hardware:
     reason: board is 100.116 x 144.894, 0.116 over the L outline (within the case's 0.3 clearance)
   - item: holes
     reason: the L holes drifted off the 5 mm inset with the outline; the case puts its bosses at the board's holes
+  - item: zones.front_edge:J2
+    reason: SMA edge-launch jack reaching through the front edge; AOEM has no case yet (outline and holes)
+    retire_by: AOEM r2
+    issue: 4
+  - item: zones.front_edge:J3
+    reason: SMA edge-launch jack reaching through the front edge; AOEM has no case yet (outline and holes)
+    retire_by: AOEM r2
+    issue: 4
+  - item: zones.front_edge:J4
+    reason: SMA edge-launch jack reaching through the front edge; AOEM has no case yet (outline and holes)
+    retire_by: AOEM r2
+    issue: 4
+  - item: zones.front_edge:J5
+    reason: SMA edge-launch jack reaching through the front edge; AOEM has no case yet (outline and holes)
+    retire_by: AOEM r2
+    issue: 4
+  - item: zones.front_edge:J6
+    reason: SMA edge-launch jack reaching through the front edge; AOEM has no case yet (outline and holes)
+    retire_by: AOEM r2
+    issue: 4
+  - item: zones.front_edge:J7
+    reason: SMA edge-launch jack reaching through the front edge; AOEM has no case yet (outline and holes)
+    retire_by: AOEM r2
+    issue: 4
+  - item: zones.front_edge:J8
+    reason: SMA edge-launch jack reaching through the front edge; AOEM has no case yet (outline and holes)
+    retire_by: AOEM r2
+    issue: 4
+  - item: zones.front_edge:J9
+    reason: SMA edge-launch jack reaching through the front edge; AOEM has no case yet (outline and holes)
+    retire_by: AOEM r2
+    issue: 4
   mcu:
     form_factor: nano
   core: v1

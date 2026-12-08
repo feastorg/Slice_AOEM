@@ -1769,6 +1769,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b633d0f-4432-450a-ab18-26df1e0f92fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/31f790ce-28bb-47aa-a3c4-d1385ff46454/ae6ab104-622b-4f2a-bfbd-564e5550680c")
 		(sheetname "/ADM3260 I2C Isolator1/")
 		(sheetfile "adm3260.kicad_sch")
@@ -5718,6 +5730,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfb10621-b023-4ca3-82c8-f83e052b0994")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/07c102e7-2da2-4c3c-8fd3-57013c7854fb/621f1485-43dd-4d0d-943f-f91a570acc18")
 		(sheetname "/ADM3260 I2C Isolator2/")
 		(sheetfile "adm3260.kicad_sch")
@@ -6386,6 +6410,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bec732d4-ba83-4af2-9e63-78dfb0c01d4e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/07c102e7-2da2-4c3c-8fd3-57013c7854fb/4bd136eb-46c3-4d47-8b3e-5a0bc2cf1eba")
 		(sheetname "/ADM3260 I2C Isolator2/")
 		(sheetfile "adm3260.kicad_sch")
@@ -7096,6 +7132,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "930a385b-e374-46e9-8be0-6238bf8a8c32")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/ae6ab104-622b-4f2a-bfbd-564e5550680c")
 		(sheetname "/ADM3260 I2C Isolator3/")
 		(sheetfile "adm3260.kicad_sch")
@@ -9878,6 +9926,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "97000b92-1d99-47b9-817f-908614f1cce2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/28e5773d-0bff-4329-9e36-26c473c3abe9/0acf2073-5727-46d1-be07-90a0910384df")
 		(sheetname "/ADM3260 I2C Isolator4/")
 		(sheetfile "adm3260.kicad_sch")
@@ -10079,6 +10139,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8d888712-4f6b-4752-8603-8e57277f9962")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/31f790ce-28bb-47aa-a3c4-d1385ff46454/0acf2073-5727-46d1-be07-90a0910384df")
 		(sheetname "/ADM3260 I2C Isolator1/")
 		(sheetfile "adm3260.kicad_sch")
@@ -12757,6 +12829,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdff69b0-aec2-4e38-9cde-12b6df5cfbe8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/07c102e7-2da2-4c3c-8fd3-57013c7854fb/ae6ab104-622b-4f2a-bfbd-564e5550680c")
 		(sheetname "/ADM3260 I2C Isolator2/")
 		(sheetfile "adm3260.kicad_sch")
@@ -13770,6 +13854,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6274a011-19d6-4cad-87a5-3156ab247086")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/28e5773d-0bff-4329-9e36-26c473c3abe9/ae6ab104-622b-4f2a-bfbd-564e5550680c")
 		(sheetname "/ADM3260 I2C Isolator4/")
 		(sheetfile "adm3260.kicad_sch")
@@ -15363,6 +15459,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "875ed796-43de-48d1-a35c-935b8bd19c7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/07c102e7-2da2-4c3c-8fd3-57013c7854fb/0acf2073-5727-46d1-be07-90a0910384df")
 		(sheetname "/ADM3260 I2C Isolator2/")
 		(sheetfile "adm3260.kicad_sch")
@@ -15789,6 +15897,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "36371ae2-39b6-48df-b1e1-695554a0cbbc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/4bd136eb-46c3-4d47-8b3e-5a0bc2cf1eba")
 		(sheetname "/ADM3260 I2C Isolator3/")
 		(sheetfile "adm3260.kicad_sch")
@@ -15989,6 +16109,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81f8dc19-8306-43ae-a030-5da894c46423")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/31f790ce-28bb-47aa-a3c4-d1385ff46454/621f1485-43dd-4d0d-943f-f91a570acc18")
 		(sheetname "/ADM3260 I2C Isolator1/")
 		(sheetfile "adm3260.kicad_sch")
@@ -19833,6 +19965,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da09aec2-6d52-4b1b-8d24-60ad65923a99")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/28e5773d-0bff-4329-9e36-26c473c3abe9/621f1485-43dd-4d0d-943f-f91a570acc18")
 		(sheetname "/ADM3260 I2C Isolator4/")
 		(sheetfile "adm3260.kicad_sch")
@@ -20129,6 +20273,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fee964a6-be1d-4389-8758-6146fb4bf2ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/28e5773d-0bff-4329-9e36-26c473c3abe9/4bd136eb-46c3-4d47-8b3e-5a0bc2cf1eba")
 		(sheetname "/ADM3260 I2C Isolator4/")
 		(sheetfile "adm3260.kicad_sch")
@@ -24483,6 +24639,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c79035cd-2f40-4c7d-972d-07b0ca7b5d66")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/31f790ce-28bb-47aa-a3c4-d1385ff46454/4bd136eb-46c3-4d47-8b3e-5a0bc2cf1eba")
 		(sheetname "/ADM3260 I2C Isolator1/")
 		(sheetfile "adm3260.kicad_sch")
@@ -27318,6 +27486,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7568961d-4f89-4545-a20d-9f21280e107c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/621f1485-43dd-4d0d-943f-f91a570acc18")
 		(sheetname "/ADM3260 I2C Isolator3/")
 		(sheetfile "adm3260.kicad_sch")
@@ -28519,6 +28699,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ae44b00-eb24-43d5-bd4c-e7fab244d47a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/cc51066b-caf0-4889-9f7b-80de1f2ad3e0/0acf2073-5727-46d1-be07-90a0910384df")
 		(sheetname "/ADM3260 I2C Isolator3/")
 		(sheetfile "adm3260.kicad_sch")
@@ -29777,6 +29969,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1E226M160AB"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9396e8ac-e53f-4979-b563-77f3a9108f3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/e3782e5b-4fc4-4be7-aca2-72372ad458b1")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -30928,6 +31133,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0805FR-071KL"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fd88adc8-b906-4430-93c2-f4261cf72838")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/32123382-22e1-4347-86b1-b347c8d250c1")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -31079,6 +31297,19 @@
 			(effects
 				(font
 					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "aa91f015-374a-448b-ae17-bc14b08d2be9")
+			(effects
+				(font
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -31239,6 +31470,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 90)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6ed37014-ef8d-4a30-9f99-e4a2e5777422")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/31ed2538-98ef-4196-b3fa-2525438623c7")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -31386,6 +31630,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "88627a2b-46fa-45b9-a11b-4be269a8428f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2652242f-bdfd-4285-8d2a-ef528f3cd86e")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -31593,6 +31850,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "21d220db-014f-47d2-8e0d-8f0762d014b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/32d4b980-678b-4a51-a970-9fff003bbb30")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -31800,6 +32070,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "30b5f4f9-d3fb-44f9-890d-0e85c182ed1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/bd6296d5-5edf-4cf1-99fb-e05739a3220a")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")
@@ -32007,6 +32290,19 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "MPN" "DFE322520FD-4R7M=P2"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e195ef32-ff17-452d-a463-da3dd4c555b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/aa9de001-57be-438d-986c-720fcbdf25a1")
 		(sheetname "/")
 		(sheetfile "BREAD_Slice.kicad_sch")

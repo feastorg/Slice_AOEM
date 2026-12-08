@@ -4074,6 +4074,17 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 83.82 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d9281eb3-52eb-494a-99cb-446f059fbe41")
 		)
@@ -4456,6 +4467,17 @@
 				)
 			)
 		)
+		(property "MPN" "C2012X5R1C106K085AC"
+			(at 87.63 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "84339ffd-4d23-4b75-80bc-b463776cf2e6")
 		)
@@ -4538,6 +4560,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 205.74 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 205.74 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -5072,6 +5105,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C2012X5R1C106K085AC"
 			(at 215.9 97.79 0)
 			(hide yes)
 			(show_name no)

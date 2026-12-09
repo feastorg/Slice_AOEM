@@ -11,7 +11,7 @@ either the slot bus or the Nano's software I2C (JP1, JP2; see Use).
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml), which also
 lists the outline and hole exceptions
 
-**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/Slice_AOEM/)
+**Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_AOEM/)
 
 ## Connections
 

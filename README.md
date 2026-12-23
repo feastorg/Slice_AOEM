@@ -3,13 +3,14 @@
 AOEM carries up to four Atlas Scientific OEM modules (pH, DO, EC or ORP;
 U3, U5, U7, U9) for water-quality experiments. Each module sits behind
 its own ADM3260 isolator (U2, U4, U6, U8), which passes I2C across the
-barrier and powers the module from an isolated 3.3 V supply. Each module
-has two SMA probe jacks on the front edge. The isolators' I2C side joins
-either the slot bus or the Nano's software I2C (JP1, JP2; see Use).
+barrier and powers the module from an isolated 3.9 V supply (nets
+ISO1_3V3 to ISO4_3V3). Each module has two SMA probe jacks on the front
+edge. The isolators' I2C side joins either the slot bus or the Nano's
+software I2C (JP1, JP2; see Use).
 
 **Board:** L, 4 layers · **MCU:** Arduino Nano, socketed ·
 **Generation:** G3 · details in [`slice.yaml`](slice.yaml), which also
-lists the outline and hole exceptions
+lists the front-edge exceptions for the jacks
 
 **Site:** [schematic, board renders, fab outputs and case](https://feastorg.github.io/hardware/Slice_AOEM/)
 
@@ -48,15 +49,19 @@ isolated side.
 
 ## Status
 
-- Built: not yet built. The silkscreen title reads "R1 11-2026".
-- Tested: no bench records.
-- Known issues: [#12](https://github.com/feastorg/Slice_AOEM/issues/12)
-  (buck values, 0805 lands, part numbers, input protection and the silk
-  title, left after core v1), [#2](https://github.com/feastorg/Slice_AOEM/issues/2)
-  (outline and `slice.yaml` dimensions against the L format),
-  [#3](https://github.com/feastorg/Slice_AOEM/issues/3) (isolate the INT
-  lines, for r2) and [#4](https://github.com/feastorg/Slice_AOEM/issues/4)
-  (channel pitch, square outline and hidden references, for r2).
+- Built: not yet built. The silkscreen title reads "BREAD Slice / Atlas Sci
+  / OEM / SLC_AOEM / G3 r1 12-2026".
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering the
+  hand parts; a break-off tab sits in front of D1. The hand parts are A1, D1,
+  J1, the jacks J2-J9, the modules U3, U5, U7, U9, the isolators U2, U4, U6, U8
+  and the P-FETs Q1, Q3, Q4, Q6, Q7, Q9, Q10, Q12. The parts list names the
+  OEM-pH for each module; buy the module each channel is for.
+- Tested: no bench records. The power switches and the 3.9 V supply are not
+  measured.
+- Known issues: [#3](https://github.com/feastorg/Slice_AOEM/issues/3)
+  (isolate the modules' INT lines, for r2; they are not connected, so firmware
+  polls) and [#4](https://github.com/feastorg/Slice_AOEM/issues/4) (channel
+  pitch, 0805 lands, hidden references and the front panel, for r2).
 
 ## Use
 
@@ -68,8 +73,23 @@ until they are bridged. Bridge the centre pad of each to the same side:
   modules directly;
 - the A side to D6 and D7 (SCL_SOFT, SDA_SOFT), so the Nano reads them.
 
+Use the B side only on a 5 V slot bus: the four channels together pull each
+line up to +5V through 1.18 kΩ (4.3 mA when low), which would lift a 3.3 V
+controller's pins.
+
 All four isolators share SCL_5V and SDA_5V, so the four modules need
-different I2C addresses.
+different I2C addresses. The factory addresses are 0x64 (EC), 0x65 (pH) and
+0x66 (ORP). To give two modules of one kind different addresses, power them
+one at a time.
+
+**Module power (EN1 to EN4).** HIGH turns a module's isolator and supply on,
+LOW turns them off. The EN lines have no pull-down, so firmware must drive all
+four as soon as it starts. Each switch is a BSS84 (0.13 A).
+
+**12 V input.** The board has no reverse-polarity diode or bulk capacitor
+on +12V, like the Slice template; +12V feeds only the buck (C1, 22 µF). D2,
+C38 and C39 are not fitted: they are the template's option to feed the Nano's
+VIN from +12V.
 
 **Probe input (JP3 to JP6).** One three-pad jumper per module, on the
 bottom side, ties the module's PRB2 pin either to its second jack's

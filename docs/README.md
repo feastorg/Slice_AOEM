@@ -6,8 +6,8 @@
   - https://www.mouser.com/ProductDetail/Molex/73251-1153?qs=vxeUf0TWHS0zlj4xWb5GCw%3D%3D
   - recommended PCB thickness: 1.60mm
 - enable switch
-  - N-channel MOSFET BS170: https://www.digikey.ca/en/products/detail/diodes-incorporated/BS170FTA/53877
-  - P-channel MOSGET BSS84: https://www.digikey.ca/en/products/detail/onsemi/BSS84/244213
+  - N-channel MOSFET 2N7002: https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF
+  - P-channel MOSFET BSS84: https://www.digikey.ca/en/products/detail/onsemi/BSS84/244213
 
 ## Engineering Notepad
 
@@ -29,7 +29,7 @@ The schematic contains several key components and sections:
    - **Connections**:
      - **Primary Side (SCL2, SDA2)**: These lines connect to the I2C bus of the non-isolated side.
      - **Secondary Side (SCL1, SDA1)**: These lines connect to the isolated I2C bus.
-     - **Power**: The chip is powered by AVCC on the primary side and 3.3V-ISO on the secondary side. Capacitors (C1-C8) are used for decoupling.
+     - **Power**: The chip is powered by AVCC on the primary side and makes 3.9 V (ISOx_3V3) on the secondary side. Capacitors (C1-C8) are used for decoupling.
 
 2. **CMOS Power Switch (Q1, Q2, Q3)**
 

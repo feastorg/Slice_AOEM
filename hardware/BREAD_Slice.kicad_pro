@@ -79,35 +79,35 @@
       ],
       "drc_exclusions": [
         [
-          "footprint_type_mismatch|153009763|116240482|0d2e3ad7-70c9-48ee-94ce-14367de6f4f3|00000000-0000-0000-0000-000000000000",
+          "footprint_type_mismatch|152900000|116240482|0d2e3ad7-70c9-48ee-94ce-14367de6f4f3|00000000-0000-0000-0000-000000000000",
           "connector is edge mount"
         ],
         [
-          "footprint_type_mismatch|153009763|129100482|722a134e-f5d1-44e5-ae3f-f7be53a373e5|00000000-0000-0000-0000-000000000000",
+          "footprint_type_mismatch|152900000|129100482|722a134e-f5d1-44e5-ae3f-f7be53a373e5|00000000-0000-0000-0000-000000000000",
           "connector is edge mount"
         ],
         [
-          "footprint_type_mismatch|153039763|146910246|e20d0256-4ec6-4695-8c7f-b725379fa54c|00000000-0000-0000-0000-000000000000",
+          "footprint_type_mismatch|152900000|146910246|e20d0256-4ec6-4695-8c7f-b725379fa54c|00000000-0000-0000-0000-000000000000",
           "connector is edge mount"
         ],
         [
-          "footprint_type_mismatch|153039763|159770246|64a110ee-3f81-4317-abf4-0e1e923d18e0|00000000-0000-0000-0000-000000000000",
+          "footprint_type_mismatch|152900000|159770246|64a110ee-3f81-4317-abf4-0e1e923d18e0|00000000-0000-0000-0000-000000000000",
           "connector is edge mount"
         ],
         [
-          "footprint_type_mismatch|153048299|86240246|6d403273-15a8-4b16-8485-1a214fb6cf00|00000000-0000-0000-0000-000000000000",
+          "footprint_type_mismatch|152900000|86240246|6d403273-15a8-4b16-8485-1a214fb6cf00|00000000-0000-0000-0000-000000000000",
           "connector is edge mount"
         ],
         [
-          "footprint_type_mismatch|153048299|99100246|1a10b93e-60ec-443c-89da-dd27e84ba643|00000000-0000-0000-0000-000000000000",
+          "footprint_type_mismatch|152900000|99100246|1a10b93e-60ec-443c-89da-dd27e84ba643|00000000-0000-0000-0000-000000000000",
           "connector is edge mount"
         ],
         [
-          "footprint_type_mismatch|153061165|56760394|3b403585-8d2e-4409-bd2d-78bef19621b8|00000000-0000-0000-0000-000000000000",
+          "footprint_type_mismatch|152900000|56760394|3b403585-8d2e-4409-bd2d-78bef19621b8|00000000-0000-0000-0000-000000000000",
           "connector is edge mount"
         ],
         [
-          "footprint_type_mismatch|153061165|69620394|62ba6dee-e4d8-4b73-8d4c-568cab795a7b|00000000-0000-0000-0000-000000000000",
+          "footprint_type_mismatch|152900000|69620394|62ba6dee-e4d8-4b73-8d4c-568cab795a7b|00000000-0000-0000-0000-000000000000",
           "connector is edge mount"
         ]
       ],

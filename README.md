@@ -53,12 +53,27 @@ isolated side.
   / OEM / SLC_AOEM / G3 r1 12-2026".
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
   hand parts; a break-off tab sits in front of D1. The hand parts are A1, D1,
-  J1, the jacks J2-J9, the modules U3, U5, U7, U9, the isolators U2, U4, U6, U8
-  and the P-FETs Q1, Q3, Q4, Q6, Q7, Q9, Q10, Q12. The parts list names the
-  OEM-pH for each module; buy the module each channel is for.
+  J1, the jacks J2-J9 and the modules U3, U5, U7, U9. The parts list names the
+  OEM-pH for each module; buy the module each channel is for. JLC had 73 of the
+  isolator (ADM3260ARSZ, C208558, four per board) on 2026-12-23: check its stock
+  before ordering.
 - Tested: no bench records. The power switches and the 3.9 V supply are not
-  measured.
-- Known issues: [#3](https://github.com/feastorg/Slice_AOEM/issues/3)
+  measured; one switch is checked in simulation (see Module power).
+- Not confirmed: I have not read the ADM3260 datasheet. Check four things in it
+  before ordering:
+  - the internal reference: 3.9 V assumes the 1.23 V of its relative, the
+    ADuM5010;
+  - the supply and output current limits: Atlas Scientific's circuit says 3.0 to
+    5.5 V in and 150 mW out, which an EC module at full reading comes near;
+  - the isolation rating: the board keeps 5.69 mm between the two sides, and I
+    claim no rating;
+  - whether SCL2 and SDA2 tolerate the 5 V pull-ups while a module is off. Atlas
+    Scientific's circuit does not answer it: it switches with PDIS and keeps the
+    chip powered, while this board removes the chip's supply. Until it is
+    answered, keep all four modules on when any is in use.
+- Known issues: switching a module on charges 20 µF through Q3 (Q6, Q9, Q12), and
+  the simulated peak is 1.0 A against the BSS84LT1G's 0.52 A pulsed rating.
+  [#3](https://github.com/feastorg/Slice_AOEM/issues/3)
   (isolate the modules' INT lines, for r2; they are not connected, so firmware
   polls) and [#4](https://github.com/feastorg/Slice_AOEM/issues/4) (channel
   pitch, 0805 lands, hidden references and the front panel, for r2).
@@ -83,8 +98,13 @@ different I2C addresses. The factory addresses are 0x64 (EC), 0x65 (pH) and
 one at a time.
 
 **Module power (EN1 to EN4).** HIGH turns a module's isolator and supply on,
-LOW turns them off. The EN lines have no pull-down, so firmware must drive all
-four as soon as it starts. Each switch is a BSS84 (0.13 A).
+LOW turns them off. R27 to R30 (100k) hold EN low, so every module stays off
+until firmware drives its line. Each switch is a BSS84LT1G (0.13 A).
+
+`python3 hardware/sim/check.py`, with `kicad-cli` and `ngspice` on PATH, compares
+the four switches' wiring with the real SOT-23 pads and simulates one: AVCC is
+0 V off or with EN undriven and 4.57 V on at 100 mA, and the Nano pin gives
+50 µA. The FET models are generic, fitted to the datasheets.
 
 **12 V input.** The board has no reverse-polarity diode or bulk capacitor
 on +12V, like the Slice template; +12V feeds only the buck (C1, 22 µF). D2,

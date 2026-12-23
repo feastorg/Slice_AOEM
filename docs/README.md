@@ -7,7 +7,7 @@
   - recommended PCB thickness: 1.60mm
 - enable switch
   - N-channel MOSFET 2N7002: https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF
-  - P-channel MOSFET BSS84: https://www.digikey.ca/en/products/detail/onsemi/BSS84/244213
+  - P-channel MOSFET BSS84LT1G: https://www.onsemi.com/pub/Collateral/BSS84LT1-D.PDF
 
 ## Engineering Notepad
 

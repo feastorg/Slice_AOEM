@@ -4238,7 +4238,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS84-D.PDF"
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS84LT1-D.PDF"
 			(at 40.64 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4261,7 +4261,7 @@
 				)
 			)
 		)
-		(property "MPN" "BSS84"
+		(property "MPN" "BSS84LT1G"
 			(at 35.56 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4272,7 +4272,7 @@
 				)
 			)
 		)
-		(property "LCSC" "hand"
+		(property "LCSC" "C82079"
 			(at 35.56 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -4968,7 +4968,7 @@
 				)
 			)
 		)
-		(property "LCSC" "hand"
+		(property "LCSC" "C208558"
 			(at 110.49 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -5230,7 +5230,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS84-D.PDF"
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS84LT1-D.PDF"
 			(at 59.69 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -5253,7 +5253,7 @@
 				)
 			)
 		)
-		(property "MPN" "BSS84"
+		(property "MPN" "BSS84LT1G"
 			(at 54.61 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -5264,7 +5264,7 @@
 				)
 			)
 		)
-		(property "LCSC" "hand"
+		(property "LCSC" "C82079"
 			(at 54.61 118.11 0)
 			(hide yes)
 			(show_name no)

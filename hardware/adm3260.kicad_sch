@@ -1796,6 +1796,18 @@
 		(uuid "eb89f22d-8b58-46e2-bf14-d23ef52ef170")
 	)
 	(junction
+		(at 26.67 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "113a3bdc-f18c-41c0-860b-455f764fc2b9")
+	)
+	(junction
+		(at 26.67 130.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "52d07da2-2c65-43e7-b445-148710d88774")
+	)
+	(junction
 		(at 87.63 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1964,6 +1976,16 @@
 	(no_connect
 		(at 161.29 113.03)
 		(uuid "b50ab226-c08c-4dce-a6c2-07492ddb1cdb")
+	)
+	(wire
+		(pts
+			(xy 26.67 125.73) (xy 26.67 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f717d3e-23fa-442a-a1b2-7ee7d9482f9a")
 	)
 	(wire
 		(pts
@@ -4286,6 +4308,121 @@
 				)
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
 					(reference "Q7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 26.67 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ccb4c89e-d9bb-455c-bb11-88068e1366cb")
+		(property "Reference" "R27"
+			(at 27.94 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 27.94 129.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 47.752 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 49.53 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 26.67 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 26.67 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d89479b-7a0f-402b-bf9f-a90599e2e7bf")
+		)
+		(pin "2"
+			(uuid "40a19b7c-5597-4ec4-ba88-4c06a1597621")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/07c102e7-2da2-4c3c-8fd3-57013c7854fb"
+					(reference "R28")
+					(unit 1)
+				)
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/28e5773d-0bff-4329-9e36-26c473c3abe9"
+					(reference "R30")
+					(unit 1)
+				)
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/31f790ce-28bb-47aa-a3c4-d1385ff46454"
+					(reference "R27")
+					(unit 1)
+				)
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
+					(reference "R29")
 					(unit 1)
 				)
 			)

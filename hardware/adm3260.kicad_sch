@@ -1711,7 +1711,7 @@
 		)
 		(uuid "1f13490d-c7f2-47e0-b04c-d4dd7e592a23")
 	)
-	(text "- 10u 16V X5R ceramic, 0805\n- 100n 50V X7R ceramic, 0603\n- Resistor, 0603, 1%, 10 kΩ"
+	(text "- 10u 16V X5R ceramic, 0805\n- 100n 50V X7R ceramic, 0603\n- Resistor, 0603, 1%, 10 kΩ\n- Module supply = 1.23 V x (1 + 22k / 10k) = 3.9 V; the 3V3 net names are kept"
 		(exclude_from_sim no)
 		(at 61.214 145.542 0)
 		(effects
@@ -5235,7 +5235,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "16.2k"
+		(property "Value" "22k"
 			(at 182.88 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5279,7 +5279,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0716K2L"
+		(property "MPN" "0603WAF2202T5E"
+			(at 185.42 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C31850"
 			(at 185.42 85.09 0)
 			(hide yes)
 			(show_name no)

@@ -92,7 +92,8 @@ controller's pins.
 
 All four isolators share SCL_5V and SDA_5V, so the four modules need
 different I2C addresses. The factory addresses are 0x64 (EC), 0x65 (pH) and
-0x66 (ORP). To give two modules of one kind different addresses, power them
+0x66 (ORP). I have not checked the DO module's address, pinout or supply range
+against its datasheet. To give two modules of one kind different addresses, power them
 one at a time.
 
 **Module power (EN1 to EN4).** HIGH turns a module's isolator and supply on,
@@ -109,7 +110,7 @@ P-FET's threshold limits:
 | Check | Result | Limit |
 | --- | --- | --- |
 | AVCC, off or EN undriven | 0 V | 0.05 V |
-| AVCC on at 100 mA, typical / worst | 4.57 / 4.17 V | 4.4 / 3.0 V |
+| AVCC on into 50 Ω (91 / 83 mA), typical / worst | 4.57 / 4.17 V | 4.4 / 3.0 V |
 | Inrush peak | 0.13 A | 0.52 A, the pulsed rating |
 | Gate off after EN falls | 0.08 µs | 10 µs |
 | AVCC when +5V rises in 10 µs, EN undriven | 0.04 V | 0.5 V |
@@ -117,8 +118,9 @@ P-FET's threshold limits:
 | AVCC when +5V rises in 4 ms, EN undriven | 0.53 V | 2.4 V |
 
 The FET models are generic, fitted to the datasheets. After switch-off, AVCC
-falls as the module's load drains 20 µF: below 2.4 V in 0.8 ms at 100 mA, longer
-at a lighter load.
+falls as the module's load drains 20 µF: below 2.4 V in 0.8 ms into 50 Ω, longer at
+a lighter load. Drive EN from the Nano only: with EN already high while +5V rises
+in 10 µs, the peak is 1.0 A, over the pulsed rating.
 
 **12 V input.** The board has no reverse-polarity diode or bulk capacitor
 on +12V, like the Slice template; +12V feeds only the buck (C1, 22 µF). D2,

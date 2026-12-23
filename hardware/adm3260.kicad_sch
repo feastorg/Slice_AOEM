@@ -1796,13 +1796,25 @@
 		(uuid "eb89f22d-8b58-46e2-bf14-d23ef52ef170")
 	)
 	(junction
+		(at 46.99 118.11)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "66943d0d-5682-44cf-b6c7-b748bd0aea55")
+	)
+	(junction
+		(at 57.15 128.27)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2a18ae00-bf5a-43d6-a1b4-e19f4b4832da")
+	)
+	(junction
 		(at 26.67 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "113a3bdc-f18c-41c0-860b-455f764fc2b9")
 	)
 	(junction
-		(at 26.67 130.81)
+		(at 26.67 137.16)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "52d07da2-2c65-43e7-b445-148710d88774")
@@ -1916,12 +1928,6 @@
 		(uuid "cabc3aea-8bd8-4823-b843-933d46cb0f70")
 	)
 	(junction
-		(at 38.1 130.81)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d8932146-fcd9-4536-9361-58236f00b24a")
-	)
-	(junction
 		(at 205.74 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1979,7 +1985,27 @@
 	)
 	(wire
 		(pts
-			(xy 26.67 125.73) (xy 26.67 130.81)
+			(xy 46.99 123.19) (xy 46.99 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36e27b6e-bd27-426c-94fe-0425e040614b")
+	)
+	(wire
+		(pts
+			(xy 46.99 128.27) (xy 57.15 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "334cf95a-8434-41dc-91c5-7dc17231b323")
+	)
+	(wire
+		(pts
+			(xy 26.67 125.73) (xy 26.67 137.16)
 		)
 		(stroke
 			(width 0)
@@ -1999,7 +2025,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 130.81) (xy 38.1 129.54)
+			(xy 38.1 137.16) (xy 38.1 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2026,16 +2052,6 @@
 			(type default)
 		)
 		(uuid "0e860c81-985e-41eb-9e38-b1808f4d3653")
-	)
-	(wire
-		(pts
-			(xy 38.1 132.08) (xy 38.1 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0fb44986-9450-4603-b609-e71ed1cc848c")
 	)
 	(wire
 		(pts
@@ -2209,7 +2225,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 124.46) (xy 29.21 118.11)
+			(xy 29.21 130.81) (xy 29.21 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2509,7 +2525,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 130.81) (xy 38.1 130.81)
+			(xy 22.86 137.16) (xy 38.1 137.16)
 		)
 		(stroke
 			(width 0)
@@ -2809,16 +2825,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 118.11) (xy 38.1 119.38)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b76b635a-c11a-4753-b7e9-7ed7f2ea2c3d")
-	)
-	(wire
-		(pts
 			(xy 71.12 66.04) (xy 78.74 66.04)
 		)
 		(stroke
@@ -2919,7 +2925,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 124.46) (xy 30.48 124.46)
+			(xy 29.21 130.81) (xy 30.48 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3248,7 +3254,7 @@
 		(uuid "229c197d-9ccb-44a4-9ad4-58a983cc7111")
 	)
 	(label "GNDP"
-		(at 38.1 132.08 270)
+		(at 37.084 137.16 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3749,7 +3755,7 @@
 	)
 	(hierarchical_label "GND"
 		(shape input)
-		(at 22.86 130.81 180)
+		(at 22.86 137.16 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3845,6 +3851,236 @@
 			(justify right)
 		)
 		(uuid "e5edbc56-a9f9-4b73-ac74-cf7b2f48e438")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 38.1 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4c02c0e1-aec3-4b68-a447-402d758d5f9b")
+		(property "Reference" "R31"
+			(at 40.132 120.904 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 40.132 122.936 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
+			(at 47.752 77.47 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 49.53 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 49.53 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 38.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 38.1 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "caa876fc-5ee1-4f7c-87ec-421152ed01bd")
+		)
+		(pin "2"
+			(uuid "d8fe32e1-c2af-4b42-a962-e8f8a0b1ec2d")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/07c102e7-2da2-4c3c-8fd3-57013c7854fb"
+					(reference "R32")
+					(unit 1)
+				)
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/28e5773d-0bff-4329-9e36-26c473c3abe9"
+					(reference "R34")
+					(unit 1)
+				)
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/31f790ce-28bb-47aa-a3c4-d1385ff46454"
+					(reference "R31")
+					(unit 1)
+				)
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 46.99 120.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0afecbb7-6e72-4edf-9e5a-4e423cee4d7a")
+		(property "Reference" "C40"
+			(at 48.006 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10n 50V C0G"
+			(at 46.228 129.794 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
+			(at 74.93 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 74.93 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM1885C1H103JA01D"
+			(at 46.99 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C85973"
+			(at 46.99 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97541b46-c0ab-4108-a445-08d5b2069e80")
+		)
+		(pin "2"
+			(uuid "294d7d71-db79-4f41-80f8-3e805deed9d0")
+		)
+		(instances
+			(project "BREAD_Slice"
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/07c102e7-2da2-4c3c-8fd3-57013c7854fb"
+					(reference "C41")
+					(unit 1)
+				)
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/28e5773d-0bff-4329-9e36-26c473c3abe9"
+					(reference "C43")
+					(unit 1)
+				)
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/31f790ce-28bb-47aa-a3c4-d1385ff46454"
+					(reference "C40")
+					(unit 1)
+				)
+				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -4325,7 +4561,7 @@
 		(dnp no)
 		(uuid "ccb4c89e-d9bb-455c-bb11-88068e1366cb")
 		(property "Reference" "R27"
-			(at 27.94 127 0)
+			(at 27.94 132.588 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4336,7 +4572,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 27.94 129.032 0)
+			(at 27.94 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5062,7 +5298,7 @@
 	)
 	(symbol
 		(lib_id "Transistor_FET:2N7002")
-		(at 35.56 124.46 0)
+		(at 35.56 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5073,7 +5309,7 @@
 		(fields_autoplaced yes)
 		(uuid "95ff23f0-95ce-4314-8c5b-b2cbce13bfba")
 		(property "Reference" "Q2"
-			(at 41.91 123.1899 0)
+			(at 41.91 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5084,7 +5320,7 @@
 			)
 		)
 		(property "Value" "2N7002"
-			(at 41.91 125.7299 0)
+			(at 41.91 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5095,7 +5331,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 40.64 126.365 0)
+			(at 40.64 132.715 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5108,7 +5344,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/product-detail/C8545.html"
-			(at 40.64 128.27 0)
+			(at 40.64 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5120,7 +5356,7 @@
 			)
 		)
 		(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
-			(at 35.56 124.46 0)
+			(at 35.56 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5131,7 +5367,7 @@
 			)
 		)
 		(property "MPN" "2N7002"
-			(at 35.56 124.46 0)
+			(at 35.56 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5142,7 +5378,7 @@
 			)
 		)
 		(property "LCSC" "C8545"
-			(at 35.56 124.46 0)
+			(at 35.56 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

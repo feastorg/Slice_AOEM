@@ -71,9 +71,7 @@ isolated side.
     Scientific's circuit does not answer it: it switches with PDIS and keeps the
     chip powered, while this board removes the chip's supply. Until it is
     answered, keep all four modules on when any is in use.
-- Known issues: switching a module on charges 20 µF through Q3 (Q6, Q9, Q12), and
-  the simulated peak is 1.0 A against the BSS84LT1G's 0.52 A pulsed rating.
-  [#3](https://github.com/feastorg/Slice_AOEM/issues/3)
+- Known issues: [#3](https://github.com/feastorg/Slice_AOEM/issues/3)
   (isolate the modules' INT lines, for r2; they are not connected, so firmware
   polls) and [#4](https://github.com/feastorg/Slice_AOEM/issues/4) (channel
   pitch, 0805 lands, hidden references and the front panel, for r2).
@@ -99,12 +97,28 @@ one at a time.
 
 **Module power (EN1 to EN4).** HIGH turns a module's isolator and supply on,
 LOW turns them off. R27 to R30 (100k) hold EN low, so every module stays off
-until firmware drives its line. Each switch is a BSS84LT1G (0.13 A).
+until firmware drives its line. Each switch is a BSS84LT1G (0.13 A). R31 to R34
+(100k) and C40 to C43 (10 nF) ramp it on over about 2.5 ms. The 100k sits in the
+2N7002's drain lead, not the P-FET's gate lead: there a fast rise of +5V would
+switch the module on through the 10 nF, and turn-off would take about 4 ms.
 
 `python3 hardware/sim/check.py`, with `kicad-cli` and `ngspice` on PATH, compares
-the four switches' wiring with the real SOT-23 pads and simulates one: AVCC is
-0 V off or with EN undriven and 4.57 V on at 100 mA, and the Nano pin gives
-50 µA. The FET models are generic, fitted to the datasheets.
+the four switches' wiring with the real SOT-23 pads and simulates one, at the
+P-FET's threshold limits:
+
+| Check | Result | Limit |
+| --- | --- | --- |
+| AVCC, off or EN undriven | 0 V | 0.05 V |
+| AVCC on at 100 mA, typical / worst | 4.57 / 4.17 V | 4.4 / 3.0 V |
+| Inrush peak | 0.13 A | 0.52 A, the pulsed rating |
+| Gate off after EN falls | 0.08 µs | 10 µs |
+| AVCC when +5V rises in 10 µs, EN undriven | 0.04 V | 0.5 V |
+| Q3's peak current in that rise | 0.40 A | 0.52 A |
+| AVCC when +5V rises in 4 ms, EN undriven | 0.53 V | 2.4 V |
+
+The FET models are generic, fitted to the datasheets. After switch-off, AVCC
+falls as the module's load drains 20 µF: below 2.4 V in 0.8 ms at 100 mA, longer
+at a lighter load.
 
 **12 V input.** The board has no reverse-polarity diode or bulk capacitor
 on +12V, like the Slice template; +12V feeds only the buck (C1, 22 µF). D2,

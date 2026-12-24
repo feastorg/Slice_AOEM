@@ -35,7 +35,7 @@ isolated side.
 
 | Pin | Net | Purpose |
 | --- | --- | --- |
-| D2 | ESTOP_MCU | E-stop input, LOW = stop: bus pin 6 through R25 (1k), R26 (100k) to GND |
+| D2 | ESTOP_MCU | E-stop input, LOW = stop, through the buffer U10 |
 | D3 | INT | slot bus INT |
 | D4 | SYNC | slot bus SYNC |
 | D5 | LED | status LED D1 (WS2812B-4020) |
@@ -177,9 +177,9 @@ Never bridge both sides.
 
 Firmware: none yet.
 
-**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: one
-Slice that drives it high keeps every Slice running. Do not run example sketches that use
-pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
+**D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: U10 keeps
+such a sketch from holding the other Slices at run, but this Slice would no longer see a stop.
+Do not run example sketches that use pins 2 to 5: D3, D4 and D5 are INT, SYNC and the status LED.
 ([Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input))
 
 The design notes in [docs/README.md](docs/README.md) describe the

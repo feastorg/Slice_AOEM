@@ -2278,7 +2278,7 @@
 		(path "/ab995440-41f2-4612-8b3b-f8246445cedd/01d14415-f598-43ee-8f8e-45abb4e849c8")
 		(sheetname "/Isolated Atlas OEM Module2/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -6405,7 +6405,7 @@
 		(path "/675e2075-7f64-4c2f-b668-6986aaaf59b7/47f93094-680f-48b6-aa28-f47844d1b6ce")
 		(sheetname "/Isolated Atlas OEM Module3/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -8332,7 +8332,7 @@
 		(path "/6fe4f499-ebd5-4b67-94f9-4b603961e6e2/01d14415-f598-43ee-8f8e-45abb4e849c8")
 		(sheetname "/Isolated Atlas OEM Module4/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -11569,7 +11569,7 @@
 		(path "/6fe4f499-ebd5-4b67-94f9-4b603961e6e2/47f93094-680f-48b6-aa28-f47844d1b6ce")
 		(sheetname "/Isolated Atlas OEM Module4/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -12062,7 +12062,7 @@
 		(path "/16360839-80fd-4f94-969f-3187cfe2d2a6/47f93094-680f-48b6-aa28-f47844d1b6ce")
 		(sheetname "/Isolated Atlas OEM Module1/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -12780,7 +12780,7 @@
 		(path "/675e2075-7f64-4c2f-b668-6986aaaf59b7/01d14415-f598-43ee-8f8e-45abb4e849c8")
 		(sheetname "/Isolated Atlas OEM Module3/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -13881,7 +13881,7 @@
 		(path "/ab995440-41f2-4612-8b3b-f8246445cedd/47f93094-680f-48b6-aa28-f47844d1b6ce")
 		(sheetname "/Isolated Atlas OEM Module2/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -25912,7 +25912,7 @@
 		(path "/16360839-80fd-4f94-969f-3187cfe2d2a6/01d14415-f598-43ee-8f8e-45abb4e849c8")
 		(sheetname "/Isolated Atlas OEM Module1/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -33231,7 +33231,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "4.7uH Isat>=1.4A"
+		(property "Value" "4.7uH Isat>=3A"
 			(at 0 -2.28 0)
 			(layer "B.Fab")
 			(uuid "e53dc175-6b64-4c84-b443-216dd5020f0d")
@@ -34026,6 +34026,98 @@
 			(uuid "7dd99521-671d-42e9-b8ea-bb5fdd4eb337")
 		)
 		(embedded_fonts no)
+	)
+	(gr_poly
+		(pts
+			(xy 136.539 161.086) (xy 136.039 161.936) (xy 137.039 161.936)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "1033a108-7495-55bd-bd87-5f4a4992906b")
+	)
+	(gr_text "PIN 1 SDA"
+		(at 140.439 161.586 0)
+		(layer "F.SilkS")
+		(uuid "30ed20b3-0bcb-5147-b382-8f5d2b559ef1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_poly
+		(pts
+			(xy 136.509 130.417) (xy 136.009 131.267) (xy 137.009 131.267)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "922b005e-d649-5e64-9276-c01c47408094")
+	)
+	(gr_text "PIN 1 SDA"
+		(at 140.409 130.917 0)
+		(layer "F.SilkS")
+		(uuid "f96f2c3c-d319-5d09-885e-0b48057d627d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_poly
+		(pts
+			(xy 136.547 100.416) (xy 136.047 101.266) (xy 137.047 101.266)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "1af9edf9-badc-57ea-a621-170b377a567c")
+	)
+	(gr_text "PIN 1 SDA"
+		(at 140.447 100.916 0)
+		(layer "F.SilkS")
+		(uuid "a0620d37-87c8-56e2-8093-1bbe8140b9c3")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_poly
+		(pts
+			(xy 136.56 70.937) (xy 136.06 71.787) (xy 137.06 71.787)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "4626b7fe-656e-5ecb-8f72-2bd732e99f5b")
+	)
+	(gr_text "PIN 1 SDA"
+		(at 140.46 71.437 0)
+		(layer "F.SilkS")
+		(uuid "a33a2dd9-7b25-5c7d-9d09-7d9bdea0b55b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
 	)
 	(gr_rect
 		(start 59.724465 153.889932)

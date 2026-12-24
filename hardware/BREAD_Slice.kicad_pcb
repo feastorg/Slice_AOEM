@@ -33958,6 +33958,138 @@
 		(layer "F.SilkS")
 		(uuid "1033a108-7495-55bd-bd87-5f4a4992906b")
 	)
+	(gr_text "BUS"
+		(at 96.2 154.9 0)
+		(layer "F.SilkS")
+		(uuid "c1e14be3-5385-5b1c-abed-0e2ac4e28132")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "NANO"
+		(at 102.7 156.8 0)
+		(layer "F.SilkS")
+		(uuid "b200bdfa-ae85-5409-87ab-0fd27d41a1d6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "BUS"
+		(at 97.3 159.4 0)
+		(layer "F.SilkS")
+		(uuid "4e4f4225-0cce-5b16-9072-17ea7f32a600")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "NANO"
+		(at 105.3 159.4 0)
+		(layer "F.SilkS")
+		(uuid "23ae8e7f-baa7-5c23-9895-7efdfacfef6a")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "M1 PROBE"
+		(at 149.6 166.85 0)
+		(layer "F.SilkS")
+		(uuid "a2b37fcc-adbb-5fce-938a-d6bbb2915419")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "M1 2ND"
+		(at 150.4 139.91 0)
+		(layer "F.SilkS")
+		(uuid "e20ab808-7795-515c-9083-be8d1eb06ca6")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "M2 PROBE"
+		(at 149.6 136.35 0)
+		(layer "F.SilkS")
+		(uuid "36457bb9-7103-5ccf-9c2f-78ba53394779")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "M2 2ND"
+		(at 150.4 109.24 0)
+		(layer "F.SilkS")
+		(uuid "e592be10-a15f-5bf0-8315-9b357c0d8780")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "M3 PROBE"
+		(at 149.6 106.38 0)
+		(layer "F.SilkS")
+		(uuid "bd5e374e-7bab-588a-b610-a60ee93e57da")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "M3 2ND"
+		(at 150.4 79.28 0)
+		(layer "F.SilkS")
+		(uuid "a4362787-3b77-5ff9-a2b9-d98ff3001f17")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "M4 PROBE"
+		(at 149.6 76.8 0)
+		(layer "F.SilkS")
+		(uuid "244a7d47-532b-52af-b528-d4170beed8cf")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(gr_text "M4 2ND"
+		(at 150.4 49.76 0)
+		(layer "F.SilkS")
+		(uuid "644756ae-ac1f-5e4e-b273-b402eb2d0760")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
 	(gr_text "PIN 1 SDA"
 		(at 140.439 161.586 0)
 		(layer "F.SilkS")

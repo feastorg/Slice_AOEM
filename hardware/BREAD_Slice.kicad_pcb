@@ -2278,7 +2278,7 @@
 		(path "/ab995440-41f2-4612-8b3b-f8246445cedd/01d14415-f598-43ee-8f8e-45abb4e849c8")
 		(sheetname "/Isolated Atlas OEM Module2/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -6405,7 +6405,7 @@
 		(path "/675e2075-7f64-4c2f-b668-6986aaaf59b7/47f93094-680f-48b6-aa28-f47844d1b6ce")
 		(sheetname "/Isolated Atlas OEM Module3/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -8332,7 +8332,7 @@
 		(path "/6fe4f499-ebd5-4b67-94f9-4b603961e6e2/01d14415-f598-43ee-8f8e-45abb4e849c8")
 		(sheetname "/Isolated Atlas OEM Module4/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -11569,7 +11569,7 @@
 		(path "/6fe4f499-ebd5-4b67-94f9-4b603961e6e2/47f93094-680f-48b6-aa28-f47844d1b6ce")
 		(sheetname "/Isolated Atlas OEM Module4/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -12062,7 +12062,7 @@
 		(path "/16360839-80fd-4f94-969f-3187cfe2d2a6/47f93094-680f-48b6-aa28-f47844d1b6ce")
 		(sheetname "/Isolated Atlas OEM Module1/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -12780,7 +12780,7 @@
 		(path "/675e2075-7f64-4c2f-b668-6986aaaf59b7/01d14415-f598-43ee-8f8e-45abb4e849c8")
 		(sheetname "/Isolated Atlas OEM Module3/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -13881,7 +13881,7 @@
 		(path "/ab995440-41f2-4612-8b3b-f8246445cedd/47f93094-680f-48b6-aa28-f47844d1b6ce")
 		(sheetname "/Isolated Atlas OEM Module2/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)
@@ -25912,7 +25912,7 @@
 		(path "/16360839-80fd-4f94-969f-3187cfe2d2a6/01d14415-f598-43ee-8f8e-45abb4e849c8")
 		(sheetname "/Isolated Atlas OEM Module1/")
 		(sheetfile "iso_atlas_oem.kicad_sch")
-		(attr smd)
+		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 2.5 0.25)

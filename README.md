@@ -63,11 +63,18 @@ isolated side.
 - Not confirmed: I have not read the ADM3260 datasheet. The isolator is wired as
   in the circuit Atlas Scientific prints in its OEM datasheets (pH OEM V3.7, page
   24): supply always on, PDIS as the enable, 10 µF at the input and the same
-  output capacitors. Check three things in the ADM3260 datasheet before ordering:
+  output capacitors. The default is the opposite: Atlas Scientific pulls EN up, so
+  its module starts on; this board pulls EN down, so a module stays off until the
+  firmware asks. Check four things in the ADM3260 datasheet before ordering:
+  - its pinout: Atlas Scientific's drawing prints no pin numbers. Ours come from
+    our library's symbol; JLC's symbol for C208558 has the same 20 pins;
   - with PDIS high, its bus-side SCL2 and SDA2 release the bus, so a module that
     is off does not block the others;
-  - its output current. The EC module needs the most, 26 mA at 3.3 V; with the
-    pull-ups about 28 mA, or 110 mW. Its relative, the ADuM5010, is rated 30 mA;
+  - its output current. The EC module needs the most: at full reading 26 mA at
+    3.3 V, so about 30 mA at 3.94 V by interpolation. The pull-ups add 1.7 mA:
+    about 32 mA, or 125 mW. Its relative, the ADuM5010, is rated 30 mA, which the
+    EC module passes only near 50,000 µS and above. Atlas Scientific's circuit runs
+    it at the same voltage;
   - its isolation rating. I claim none for the board (see Isolation).
 - INT: each module's interrupt pin is left open, as Atlas Scientific asks when it
   is not used, so nothing but the isolator joins the two sides. Firmware reads the
@@ -88,7 +95,8 @@ until they are bridged. Bridge the centre pad of each to the same side:
 
 Use the B side only on a 5 V slot bus: the four channels together pull each
 line up to +5V through 1.18 kΩ (4.3 mA when low), which would lift a 3.3 V
-controller's pins.
+controller's pins. The 4.3 mA is also above the 3 mA that standard I2C parts are
+specified to sink: check the bus's low level with every part that shares it.
 
 All four isolators share SCL_5V and SDA_5V, so the four modules need
 different I2C addresses. The factory addresses are 0x64 (EC), 0x65 (pH) and
@@ -101,7 +109,12 @@ it off. R27 to R30 (100k) hold EN low, so every module stays off until firmware
 drives its line. EN drives a 2N7002 (Q2, Q5, Q8, Q11) that pulls the isolator's
 PDIS pin low; R31 to R34 (100k) pull PDIS to +5V when it is off. The isolators
 stay powered from +5V, so their I2C pins never see the 5 V pull-ups with the
-chip's supply off. Turn the modules on one at a time.
+chip's supply off.
+
+Four isolators starting together can draw about 1.1 A from +5V for a moment (the
+ADuM5010's typical short-circuit input is 0.28 A at 5 V). Power
+the board from 12 V, not from the Nano's USB, whenever modules are on, and let the
+firmware start them one at a time.
 
 The module supply is set by 22k over 10k: 3.94 V if the ADM3260 has the 1.23 V
 reference of the ADuM5010. Atlas Scientific's EC circuit uses 10k over 4.7k and
@@ -120,7 +133,8 @@ board adds no stitching capacitance. Smallest gaps, measured on the filled board
 | Modules 3 and 4 | 3.69 mm | 3.69 mm | 3.69 mm | 3.69 mm |
 
 DRC holds 5.6 mm and 3.6 mm on each layer (`hardware/BREAD_Slice.kicad_dru`, net
-classes ISO1 to ISO4). The isolation is for measurement, to break ground loops
+classes ISO1 to ISO4). The rules do not cover unplated holes or copper on different
+layers: check those by hand after a layout change. The isolation is for measurement, to break ground loops
 between probes. It is not a safety barrier: keep mains and other hazardous voltages
 off the probes. Clean the flux from under and around each module after soldering;
 Atlas Scientific warns that residue spoils the readings.

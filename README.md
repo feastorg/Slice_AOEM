@@ -58,9 +58,11 @@ isolated side.
   isolator (ADM3260ARSZ, C208558, four per board) on 2026-12-23: check its stock
   before ordering.
 - **Fit each module with its pin 1 at the "PIN 1 SDA" mark.** The mark is beside the pad and stays
-  visible. Pin 1 is at the end with the square chip that sits at 45°, as the outline inside the pads shows.
-  The pH and ORP modules have 10 pins and the land has 12 pads: line up the pin 1 end, and the last
-  two pads (PRB3 and PRB4, for the second jack) stay empty. A module turned by 180° also fits, at the
+  visible. On the pH, ORP and EC modules pin 1 is SDA, at the end with the large square chip that sits
+  at 45°, as the outline inside the pads shows. The EC module has a second, smaller chip at 45° at the
+  other end: go by the large one. These three modules have 10 pins and the land has 12 pads: line up
+  the pin 1 end, and the last two pads (PRB3 and PRB4, for the second jack) stay empty. I have not
+  checked the DO module: compare its datasheet with the land before fitting one. A module turned by 180° also fits, at the
   same end, but wrongly: its GND pin then lies on SDA, its SCL pin on the 3.9 V supply and its SDA pin on
   GND. It cannot work, and it is fed through its I2C pins, for which Atlas Scientific gives no
   rating. Do not power it: turn it first, and do not trust one that has been powered that way.

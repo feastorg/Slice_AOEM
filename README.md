@@ -148,8 +148,14 @@ between probes. It is not a safety barrier: keep mains and other hazardous volta
 off the probes. Clean the flux from under and around each module after soldering;
 Atlas Scientific warns that residue spoils the readings.
 
+The 5 V buck starts at about 7.6 V on the bus (8.1 V at most) and stops at about 6.7 V (7.4 V at
+most), so it stays off while only USB feeds the Slice. USB still puts about 4 V on the bus of an
+unpowered Loaf: do not plug USB into a Slice there. Unplug it before you switch the Loaf off: other
+Slices may lack this protection.
+
 **12 V input.** The board has no reverse-polarity diode or bulk capacitor
-on +12V, like the Slice template; +12V feeds only the buck (C1, 22 µF). D2,
+on +12V, like the Slice template; +12V feeds only the buck (C1, 22 µF) and
+its enable divider (R35, R36). D2,
 C38 and C39 are not fitted: they are the template's option to feed the Nano's
 VIN from +12V.
 

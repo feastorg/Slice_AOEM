@@ -22,14 +22,14 @@ isolated side.
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| J9 | none | Module 4 (U9), second probe: centre SIG_2 to PRB3, outer REF_2 to PRB4 |
-| J8 | none | Module 4 (U9), first probe: centre SIG_1 to PRB1, outer REF_1 to JP6 |
-| J7 | none | Module 3 (U7), second probe, as J9 |
-| J6 | none | Module 3 (U7), first probe, as J8; outer to JP5 |
-| J5 | none | Module 2 (U5), second probe, as J9 |
-| J4 | none | Module 2 (U5), first probe, as J8; outer to JP4 |
-| J3 | none | Module 1 (U3), second probe, as J9 |
-| J2 | none | Module 1 (U3), first probe, as J8; outer to JP3 |
+| J9 | M4 2ND | Module 4 (U9), second probe: centre SIG_2 to PRB3, outer REF_2 to PRB4 |
+| J8 | M4 PROBE | Module 4 (U9), first probe: centre SIG_1 to PRB1, outer REF_1 to JP6 |
+| J7 | M3 2ND | Module 3 (U7), second probe, as J9 |
+| J6 | M3 PROBE | Module 3 (U7), first probe, as J8; outer to JP5 |
+| J5 | M2 2ND | Module 2 (U5), second probe, as J9 |
+| J4 | M2 PROBE | Module 2 (U5), first probe, as J8; outer to JP4 |
+| J3 | M1 2ND | Module 1 (U3), second probe, as J9 |
+| J2 | M1 PROBE | Module 1 (U3), first probe, as J8; outer to JP3 |
 
 ## Nano pin map
 
@@ -98,11 +98,11 @@ isolated side.
 supplied, and the isolators' I2C side (SCL_5V, SDA_5V) reaches nothing
 until they are bridged. Bridge the centre pad of each to the same side:
 
-- the B side to the slot bus (I2C_CLK, I2C_DAT), so the host reads the
-  modules directly;
-- the A side to D6 and D7 (SCL_SOFT, SDA_SOFT), so the Nano reads them.
+- "BUS", the slot bus (I2C_CLK, I2C_DAT), so the host reads the modules
+  directly;
+- "NANO", D6 and D7 (SCL_SOFT, SDA_SOFT), so the Nano reads them.
 
-Use the B side only on a 5 V slot bus: the four channels together pull each
+Use "BUS" only on a 5 V slot bus: the four channels together pull each
 line up to +5V through 1.18 kΩ (4.3 mA when low), which would lift a 3.3 V
 controller's pins. The 4.3 mA is also above the 3 mA that standard I2C parts are
 specified to sink: check the bus's low level with every part that shares it.
@@ -154,10 +154,20 @@ C38 and C39 are not fitted: they are the template's option to feed the Nano's
 VIN from +12V.
 
 **Probe input (JP3 to JP6).** One three-pad jumper per module, on the
-bottom side, ties the module's PRB2 pin either to its second jack's
-centre (SIG_2, the A side) or to its first jack's outer contact (REF_1,
-the B side). Bridge the side that the module's probe wiring needs, per
-Atlas Scientific's datasheet for that module.
+bottom side, for modules 1 to 4 in that order. It connects the module's
+fifth pin (PRB2), the return of the probe signal:
+
+| Bridge | PRB2 goes to | Use it for |
+| --- | --- | --- |
+| "REG." (centre pad to pad 3) | outer contact of the first jack (REF_1) | a probe on one coaxial cable |
+| "SPLIT" (centre pad to pad 1) | centre of the second jack (SIG_2) | a probe whose return has a cable of its own |
+
+**Bridge one side before the first reading.** All four are open as supplied. PRB2 and the first
+jack's outer contact then go nowhere, and the module reads wrong without
+reporting an error. For a pH, ORP or EC probe on one cable, bridge "REG." and use the
+first jack ("M1 PROBE" to "M4 PROBE"): Atlas Scientific connects pin 4 to the
+connector's centre and pin 5 to its outer contact (pH OEM V3.7, pages 25 and 26).
+Never bridge both sides.
 
 Firmware: none yet. Firmware for this board must read the e-stop (D2)
 with no internal pull-up, as [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-polarity)

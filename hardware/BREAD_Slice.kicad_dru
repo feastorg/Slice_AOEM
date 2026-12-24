@@ -6,3 +6,13 @@
 	(constraint silk_clearance)
 	(severity ignore)
 	(condition "A.memberOfFootprint('Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Horizontal') && B.Layer == 'Edge.Cuts'"))
+
+# Isolation. Net classes ISO1 to ISO4 hold each channel's isolated nets (net class patterns in the
+# project file). KiCad compares copper on one layer only: an overlap between layers needs a look.
+(rule "between two channels' isolated sides"
+	(constraint clearance (min 3.6mm))
+	(condition "(A.hasNetclass('ISO1') && !B.hasNetclass('ISO1')) || (A.hasNetclass('ISO2') && !B.hasNetclass('ISO2')) || (A.hasNetclass('ISO3') && !B.hasNetclass('ISO3')) || (A.hasNetclass('ISO4') && !B.hasNetclass('ISO4'))"))
+
+(rule "main side to an isolated side"
+	(constraint clearance (min 5.6mm))
+	(condition "(A.hasNetclass('ISO1') || A.hasNetclass('ISO2') || A.hasNetclass('ISO3') || A.hasNetclass('ISO4')) && !(B.hasNetclass('ISO1') || B.hasNetclass('ISO2') || B.hasNetclass('ISO3') || B.hasNetclass('ISO4'))"))

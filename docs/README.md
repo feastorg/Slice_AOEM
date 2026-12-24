@@ -5,9 +5,8 @@
 - Molex edge mount horizontal SMA connector: 73251-1153
   - https://www.mouser.com/ProductDetail/Molex/73251-1153?qs=vxeUf0TWHS0zlj4xWb5GCw%3D%3D
   - recommended PCB thickness: 1.60mm
-- enable switch
+- module enable
   - N-channel MOSFET 2N7002: https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF
-  - P-channel MOSFET BSS84LT1G: https://www.onsemi.com/pub/Collateral/BSS84LT1-D.PDF
 
 ## Engineering Notepad
 
@@ -29,13 +28,13 @@ The schematic contains several key components and sections:
    - **Connections**:
      - **Primary Side (SCL2, SDA2)**: These lines connect to the I2C bus of the non-isolated side.
      - **Secondary Side (SCL1, SDA1)**: These lines connect to the isolated I2C bus.
-     - **Power**: The chip is powered by AVCC on the primary side and makes 3.9 V (ISOx_3V3) on the secondary side. Capacitors (C1-C8) are used for decoupling.
+     - **Power**: The chip is powered from +5V on the primary side, always on, and makes 3.9 V (ISOx_3V3) on the secondary side. Decoupling follows Atlas Scientific's circuit: 10 µF at the input, two 10 µF and two 100 nF at the output.
 
-2. **CMOS Power Switch (Q1, Q2, Q3)**
+2. **Module Enable (Q2)**
 
-   - **Purpose**: Controls the power to the isolated section.
+   - **Purpose**: Turns the isolated supply on and off through the ADM3260's PDIS pin.
    - **Connections**:
-     - **EN**: The enable line controls the gates of the MOSFETs, allowing the AVCC power to be switched.
+     - **EN**: High turns Q2 on, which pulls PDIS low and starts the supply. R31 holds PDIS at +5V otherwise.
 
 3. **Analog Sensor (U2)**
    - **Purpose**: This interfaces with an Atlas Scientific OEM module sensor.
@@ -65,5 +64,5 @@ The arrangement of layers is crucial for signal integrity, power distribution, a
 ### Key Clarifications
 
 - **I2C Isolation**: The ADM3260 ensures that the I2C bus on the primary side is electrically isolated from the secondary side. This prevents noise and interference from affecting sensitive analog measurements.
-- **Power Switch**: The CMOS power switch ensures that the isolated section can be powered down independently, reducing power consumption when the sensor is not in use.
+- **Module Enable**: PDIS lets the isolated section be powered down independently, reducing power consumption when the sensor is not in use.
 - **Ground and Power Planes**: The use of dedicated ground and power planes reduces noise and provides a stable reference for all signals, improving overall performance and reliability.

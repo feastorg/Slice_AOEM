@@ -1119,320 +1119,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Transistor_FET:BSS84"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "BSS84"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://assets.nexperia.com/documents/data-sheet/BSS84.pdf"
-				(at 5.08 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "-0.13A Id, -50V Vds, P-Channel MOSFET, SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "P-Channel MOSFET"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?23*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BSS84_0_1"
-				(polyline
-					(pts
-						(xy 0.254 1.905) (xy 0.254 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 0) (xy -2.54 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 2.286) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 0.508) (xy 0.762 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.762 -1.27) (xy 0.762 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.651 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 2.54) (xy 2.54 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 2.54 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 2.54 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BSS84_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_names
@@ -1689,7 +1375,7 @@
 		)
 		(uuid "1466ad26-ced5-4771-86ed-7092094c6539")
 	)
-	(text "CMOS Power Switch"
+	(text "Module Enable"
 		(exclude_from_sim no)
 		(at 44.704 100.33 0)
 		(effects
@@ -1711,9 +1397,9 @@
 		)
 		(uuid "1f13490d-c7f2-47e0-b04c-d4dd7e592a23")
 	)
-	(text "- 10u 16V X5R ceramic, 0805\n- 100n 50V X7R ceramic, 0603\n- Resistor, 0603, 1%, 10 kΩ\n- Module supply = 1.23 V x (1 + 22k / 10k) = 3.9 V; the 3V3 net names are kept"
+	(text "- 10u 16V X5R ceramic, 0805\n- 100n 50V X7R ceramic, 0603\n- Resistor, 0603, 1%, 10 kΩ\n- Module supply = 1.23 V x (1 + 22k / 10k) = 3.9 V; the 3V3 net names are kept\n- EN high pulls PDIS low and turns the module supply on, as in Atlas Scientific's OEM circuit; the isolator stays powered from +5V"
 		(exclude_from_sim no)
-		(at 61.214 145.542 0)
+		(at 61.214 147.32 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1796,18 +1482,6 @@
 		(uuid "eb89f22d-8b58-46e2-bf14-d23ef52ef170")
 	)
 	(junction
-		(at 46.99 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "66943d0d-5682-44cf-b6c7-b748bd0aea55")
-	)
-	(junction
-		(at 57.15 128.27)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2a18ae00-bf5a-43d6-a1b4-e19f4b4832da")
-	)
-	(junction
 		(at 26.67 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1818,24 +1492,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "52d07da2-2c65-43e7-b445-148710d88774")
-	)
-	(junction
-		(at 87.63 74.93)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3cecc5b5-de51-4e44-8a98-ee5fcbae04e5")
-	)
-	(junction
-		(at 38.1 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "446bef2b-b595-4a70-8732-44f6ea345ced")
-	)
-	(junction
-		(at 38.1 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4a9b65ab-48d9-4fd3-850c-d03e9d51a5aa")
 	)
 	(junction
 		(at 205.74 80.01)
@@ -1898,18 +1554,6 @@
 		(uuid "a3629075-7468-415c-ac5c-c39e87b6a5d4")
 	)
 	(junction
-		(at 87.63 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b1cec1dc-f05f-4ff1-aac5-6b3b7e802b73")
-	)
-	(junction
-		(at 29.21 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b5b132d7-151f-4f6d-b257-cda8e64720de")
-	)
-	(junction
 		(at 74.93 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1938,12 +1582,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e60477f6-018f-4d25-96c7-679615d7f6da")
-	)
-	(junction
-		(at 87.63 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e79a13c8-6d5b-4ea8-8fbc-6e3111379394")
 	)
 	(junction
 		(at 245.11 92.71)
@@ -1985,23 +1623,23 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 123.19) (xy 46.99 128.27)
+			(xy 38.1 105.41) (xy 38.1 118.11)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "36e27b6e-bd27-426c-94fe-0425e040614b")
+		(uuid "cb2bfe39-56bf-4ab7-8cc6-2fe349d42fb3")
 	)
 	(wire
 		(pts
-			(xy 46.99 128.27) (xy 57.15 128.27)
+			(xy 38.1 125.73) (xy 48.26 125.73)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "334cf95a-8434-41dc-91c5-7dc17231b323")
+		(uuid "116d7442-6b5d-4d27-bf6c-f5c7fa0eec32")
 	)
 	(wire
 		(pts
@@ -2042,16 +1680,6 @@
 			(type solid)
 		)
 		(uuid "0a93de7f-0998-4f86-8f5b-8bc47a008892")
-	)
-	(wire
-		(pts
-			(xy 29.21 118.11) (xy 29.21 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0e860c81-985e-41eb-9e38-b1808f4d3653")
 	)
 	(wire
 		(pts
@@ -2162,26 +1790,6 @@
 			(type default)
 		)
 		(uuid "1f099c53-da67-473d-ab08-f37ac7b9df29")
-	)
-	(wire
-		(pts
-			(xy 87.63 87.63) (xy 71.12 87.63)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "1f69816a-7027-463e-8379-92b56e95c788")
-	)
-	(wire
-		(pts
-			(xy 87.63 66.04) (xy 87.63 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ff2ec79-df51-4dbd-aab1-75facb28fe10")
 	)
 	(wire
 		(pts
@@ -2305,16 +1913,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 105.41) (xy 38.1 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3cb96957-c540-4db6-b8ce-4dfd660ceeea")
-	)
-	(wire
-		(pts
 			(xy 49.53 81.28) (xy 49.53 92.71)
 		)
 		(stroke
@@ -2422,26 +2020,6 @@
 			(type default)
 		)
 		(uuid "666cfedf-214a-4ac9-87d0-9796fbab59e2")
-	)
-	(wire
-		(pts
-			(xy 38.1 116.84) (xy 38.1 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6cbb42dd-9570-4323-8980-4e3a7d2926e9")
-	)
-	(wire
-		(pts
-			(xy 57.15 123.19) (xy 57.15 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6cc96121-acd2-474e-98bf-7442270070a1")
 	)
 	(wire
 		(pts
@@ -2612,16 +2190,6 @@
 			(type default)
 		)
 		(uuid "99686186-d333-47ea-a224-e26b183e207b")
-	)
-	(wire
-		(pts
-			(xy 57.15 113.03) (xy 57.15 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c3fb873-88d4-4ece-8070-5af0f07c8e87")
 	)
 	(wire
 		(pts
@@ -2815,16 +2383,6 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 118.11) (xy 49.53 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b754caa5-179d-4678-a63c-b089e683ddae")
-	)
-	(wire
-		(pts
 			(xy 71.12 66.04) (xy 78.74 66.04)
 		)
 		(stroke
@@ -2885,16 +2443,6 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 111.76) (xy 30.48 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c36e0b7d-5928-4243-a790-fafb5d763309")
-	)
-	(wire
-		(pts
 			(xy 161.29 90.17) (xy 170.18 90.17)
 		)
 		(stroke
@@ -2912,16 +2460,6 @@
 			(type default)
 		)
 		(uuid "c8c7caf7-0c50-4c58-b0ec-d2d6805c0b55")
-	)
-	(wire
-		(pts
-			(xy 38.1 105.41) (xy 38.1 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb2b32a4-1949-45b9-8125-580f3b324b26")
 	)
 	(wire
 		(pts
@@ -2962,16 +2500,6 @@
 			(type solid)
 		)
 		(uuid "d387249d-16d1-4b87-8503-956727879eb4")
-	)
-	(wire
-		(pts
-			(xy 87.63 72.39) (xy 87.63 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4888625-0fac-4f99-8136-ae74aa26e74d")
 	)
 	(wire
 		(pts
@@ -3102,16 +2630,6 @@
 			(type default)
 		)
 		(uuid "f0a6f587-f5f7-4cae-af62-62ff4fa05fd0")
-	)
-	(wire
-		(pts
-			(xy 57.15 132.08) (xy 64.77 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f760ee34-2785-434c-83dd-108fec6bbb37")
 	)
 	(wire
 		(pts
@@ -3283,16 +2801,6 @@
 		)
 		(uuid "2e4f1232-9c99-462c-81a8-3c7cab80e306")
 	)
-	(label "AVCC"
-		(at 64.77 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "34aa5770-7c51-4740-87c6-91ed2495e15a")
-	)
 	(label "GNDP1"
 		(at 170.18 82.55 180)
 		(effects
@@ -3324,12 +2832,12 @@
 		(uuid "3ce9691c-809e-40fa-b9a2-150577fd1cdb")
 	)
 	(label "PDIS"
-		(at 71.12 87.63 0)
+		(at 48.26 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "4555eebb-15a9-4a1b-ad32-c4fd033c01ce")
 	)
@@ -3493,7 +3001,7 @@
 		)
 		(uuid "93521934-9390-4ead-a11d-18c2c1e3decd")
 	)
-	(label "AVCC"
+	(label "VCC"
 		(at 71.12 66.04 0)
 		(effects
 			(font
@@ -3563,7 +3071,7 @@
 		)
 		(uuid "ad46a9bf-b294-4c11-afa0-f7660285f78e")
 	)
-	(label "AVCC"
+	(label "VCC"
 		(at 69.85 100.33 0)
 		(effects
 			(font
@@ -3969,121 +3477,6 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 46.99 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0afecbb7-6e72-4edf-9e5a-4e423cee4d7a")
-		(property "Reference" "C40"
-			(at 48.006 123.444 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10n 50V C0G"
-			(at 46.228 129.794 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
-			(at 74.93 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 74.93 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 74.93 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM1885C1H103JA01D"
-			(at 46.99 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C85973"
-			(at 46.99 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "97541b46-c0ab-4108-a445-08d5b2069e80")
-		)
-		(pin "2"
-			(uuid "294d7d71-db79-4f41-80f8-3e805deed9d0")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/07c102e7-2da2-4c3c-8fd3-57013c7854fb"
-					(reference "C41")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/28e5773d-0bff-4329-9e36-26c473c3abe9"
-					(reference "C43")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/31f790ce-28bb-47aa-a3c4-d1385ff46454"
-					(reference "C40")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
-					(reference "C42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
 		(at 215.9 74.93 180)
 		(unit 1)
 		(body_style 1)
@@ -4421,129 +3814,6 @@
 				)
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
 					(reference "C23")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:BSS84")
-		(at 35.56 111.76 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1542efed-8053-4aa8-aef8-ba74e518dcec")
-		(property "Reference" "Q1"
-			(at 41.91 110.4899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BSS84"
-			(at 41.91 113.0299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 40.64 113.665 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS84LT1-D.PDF"
-			(at 40.64 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "-0.13A Id, -50V Vds, P-Channel MOSFET, SOT-23"
-			(at 35.56 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BSS84LT1G"
-			(at 35.56 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C82079"
-			(at 35.56 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "234805be-e3c9-4805-a93e-b8700fe99fd4")
-		)
-		(pin "3"
-			(uuid "509a2a16-7367-4cb9-9f40-80c9fd118dc1")
-		)
-		(pin "2"
-			(uuid "e352c25c-9028-4a35-91ad-a33533accc00")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/07c102e7-2da2-4c3c-8fd3-57013c7854fb"
-					(reference "Q4")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/28e5773d-0bff-4329-9e36-26c473c3abe9"
-					(reference "Q10")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/31f790ce-28bb-47aa-a3c4-d1385ff46454"
-					(reference "Q1")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
-					(reference "Q7")
 					(unit 1)
 				)
 			)
@@ -4892,121 +4162,6 @@
 				)
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
 					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 87.63 69.85 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4bd136eb-46c3-4d47-8b3e-5a0bc2cf1eba")
-		(property "Reference" "C8"
-			(at 90.17 68.5735 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "10u 16V X5R"
-			(at 87.63 62.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
-			(at 87.63 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 87.63 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 87.63 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "CL21A106KAYNNNE"
-			(at 87.63 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C15850"
-			(at 87.63 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "84339ffd-4d23-4b75-80bc-b463776cf2e6")
-		)
-		(pin "2"
-			(uuid "cf86ea13-e376-41aa-9e6f-c7924c719234")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/07c102e7-2da2-4c3c-8fd3-57013c7854fb"
-					(reference "C16")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/28e5773d-0bff-4329-9e36-26c473c3abe9"
-					(reference "C32")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/31f790ce-28bb-47aa-a3c4-d1385ff46454"
-					(reference "C8")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
-					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -5413,129 +4568,6 @@
 				)
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
 					(reference "Q8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_FET:BSS84")
-		(at 54.61 118.11 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a106a73d-eecd-49b6-b6b9-04244119fe22")
-		(property "Reference" "Q3"
-			(at 60.96 116.8399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BSS84"
-			(at 60.96 119.3799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 59.69 120.015 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS84LT1-D.PDF"
-			(at 59.69 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "-0.13A Id, -50V Vds, P-Channel MOSFET, SOT-23"
-			(at 54.61 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BSS84LT1G"
-			(at 54.61 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C82079"
-			(at 54.61 118.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4abaf878-2504-46e6-86b5-353a1cb0fd18")
-		)
-		(pin "3"
-			(uuid "1d9aabd6-d390-493f-a464-c1815d790522")
-		)
-		(pin "2"
-			(uuid "e7d45120-04f8-42e9-857b-9f4b60659806")
-		)
-		(instances
-			(project "BREAD_Slice"
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/07c102e7-2da2-4c3c-8fd3-57013c7854fb"
-					(reference "Q6")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/28e5773d-0bff-4329-9e36-26c473c3abe9"
-					(reference "Q12")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/31f790ce-28bb-47aa-a3c4-d1385ff46454"
-					(reference "Q3")
-					(unit 1)
-				)
-				(path "/66043bca-a260-4915-9fce-8a51d324c687/cc51066b-caf0-4889-9f7b-80de1f2ad3e0"
-					(reference "Q9")
 					(unit 1)
 				)
 			)

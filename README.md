@@ -41,10 +41,10 @@ isolated side.
 | D5 | LED | status LED D1 (WS2812B-4020) |
 | D6 | SCL_SOFT | software I2C clock to the isolators, through JP1 |
 | D7 | SDA_SOFT | software I2C data to the isolators, through JP2 |
-| D8 | EN4 | module 4 power switch |
-| D9 | EN3 | module 3 power switch |
-| D10 | EN2 | module 2 power switch |
-| D11 | EN1 | module 1 power switch |
+| D8 | EN4 | module 4 enable |
+| D9 | EN3 | module 3 enable |
+| D10 | EN2 | module 2 enable |
+| D11 | EN1 | module 1 enable |
 | A4 / A5 | I2C_DAT / I2C_CLK | slot bus I2C |
 
 ## Status
@@ -57,24 +57,24 @@ isolated side.
   OEM-pH for each module; buy the module each channel is for. JLC had 73 of the
   isolator (ADM3260ARSZ, C208558, four per board) on 2026-12-23: check its stock
   before ordering.
-- Tested: no bench records. The power switches and the 3.9 V supply are not
-  measured; one switch is checked in simulation (see Module power).
-- Not confirmed: I have not read the ADM3260 datasheet. Check four things in it
-  before ordering:
-  - the internal reference: 3.9 V assumes the 1.23 V of its relative, the
-    ADuM5010;
-  - the supply and output current limits: Atlas Scientific's circuit says 3.0 to
-    5.5 V in and 150 mW out, which an EC module at full reading comes near;
-  - the isolation rating: the board keeps 5.69 mm between the two sides, and I
-    claim no rating;
-  - whether SCL2 and SDA2 tolerate the 5 V pull-ups while a module is off. Atlas
-    Scientific's circuit does not answer it: it switches with PDIS and keeps the
-    chip powered, while this board removes the chip's supply. Until it is
-    answered, keep all four modules on when any is in use.
-- Known issues: [#3](https://github.com/feastorg/Slice_AOEM/issues/3)
-  (isolate the modules' INT lines, for r2; they are not connected, so firmware
-  polls) and [#4](https://github.com/feastorg/Slice_AOEM/issues/4) (channel
-  pitch, 0805 lands, hidden references and the front panel, for r2).
+- Tested: no bench records. Measure on the first board: each module's supply off
+  and on, that the I2C bus stays free while modules are off, and +5V while all
+  four start.
+- Not confirmed: I have not read the ADM3260 datasheet. The isolator is wired as
+  in the circuit Atlas Scientific prints in its OEM datasheets (pH OEM V3.7, page
+  24): supply always on, PDIS as the enable, 10 µF at the input and the same
+  output capacitors. Check three things in the ADM3260 datasheet before ordering:
+  - with PDIS high, its bus-side SCL2 and SDA2 release the bus, so a module that
+    is off does not block the others;
+  - its output current. The EC module needs the most, 26 mA at 3.3 V; with the
+    pull-ups about 28 mA, or 110 mW. Its relative, the ADuM5010, is rated 30 mA;
+  - its isolation rating. I claim none for the board (see Isolation).
+- INT: each module's interrupt pin is left open, as Atlas Scientific asks when it
+  is not used, so nothing but the isolator joins the two sides. Firmware reads the
+  module's "new reading available" register instead
+  ([#3](https://github.com/feastorg/Slice_AOEM/issues/3)).
+- Known issues: [#4](https://github.com/feastorg/Slice_AOEM/issues/4) (channel
+  pitch, 0805 lands, two hidden references per channel and the front panel, for r2).
 
 ## Use
 
@@ -96,31 +96,34 @@ different I2C addresses. The factory addresses are 0x64 (EC), 0x65 (pH) and
 against its datasheet. To give two modules of one kind different addresses, power them
 one at a time.
 
-**Module power (EN1 to EN4).** HIGH turns a module's isolator and supply on,
-LOW turns them off. R27 to R30 (100k) hold EN low, so every module stays off
-until firmware drives its line. Each switch is a BSS84LT1G (0.13 A). R31 to R34
-(100k) and C40 to C43 (10 nF) ramp it on over about 2.5 ms. The 100k sits in the
-2N7002's drain lead, not the P-FET's gate lead: there a fast rise of +5V would
-switch the module on through the 10 nF, and turn-off would take about 4 ms.
+**Module power (EN1 to EN4).** HIGH turns a module's isolated supply on, LOW turns
+it off. R27 to R30 (100k) hold EN low, so every module stays off until firmware
+drives its line. EN drives a 2N7002 (Q2, Q5, Q8, Q11) that pulls the isolator's
+PDIS pin low; R31 to R34 (100k) pull PDIS to +5V when it is off. The isolators
+stay powered from +5V, so their I2C pins never see the 5 V pull-ups with the
+chip's supply off. Turn the modules on one at a time.
 
-`python3 hardware/sim/check.py`, with `kicad-cli` and `ngspice` on PATH, compares
-the four switches' wiring with the real SOT-23 pads and simulates one, at the
-P-FET's threshold limits:
+The module supply is set by 22k over 10k: 3.94 V if the ADM3260 has the 1.23 V
+reference of the ADuM5010. Atlas Scientific's EC circuit uses 10k over 4.7k and
+gives 3.9 V for it, 2 % below this ratio. The modules take 3.3 V (pH, ORP) or 3.0 V
+(EC) to 5.5 V.
 
-| Check | Result | Limit |
-| --- | --- | --- |
-| AVCC, off or EN undriven | 0 V | 0.05 V |
-| AVCC on into 50 Ω (91 / 83 mA), typical / worst | 4.57 / 4.17 V | 4.4 / 3.0 V |
-| Inrush peak | 0.13 A | 0.52 A, the pulsed rating |
-| Gate off after EN falls | 0.08 µs | 10 µs |
-| AVCC when +5V rises in 10 µs, EN undriven | 0.04 V | 0.5 V |
-| Q3's peak current in that rise | 0.40 A | 0.52 A |
-| AVCC when +5V rises in 4 ms, EN undriven | 0.53 V | 2.4 V |
+**Isolation.** Each module, its two jacks and their outer contacts float on their
+own ground. No copper of one side lies over copper of the other on any layer, so the
+board adds no stitching capacitance. Smallest gaps, measured on the filled board:
 
-The FET models are generic, fitted to the datasheets. After switch-off, AVCC
-falls as the module's load drains 20 µF: below 2.4 V in 0.8 ms into 50 Ω, longer at
-a lighter load. Drive EN from the Nano only: with EN already high while +5V rises
-in 10 µs, the peak is 1.0 A, over the pulsed rating.
+| Between | F.Cu | In1.Cu | In2.Cu | B.Cu |
+| --- | --- | --- | --- | --- |
+| Main side and each module | 5.69 mm | 6.61 mm | 6.27 mm | 5.98 mm |
+| Modules 1 and 2 | 4.88 mm | 4.88 mm | 4.88 mm | 4.88 mm |
+| Modules 2 and 3 | 4.21 mm | 4.21 mm | 4.21 mm | 4.21 mm |
+| Modules 3 and 4 | 3.69 mm | 3.69 mm | 3.69 mm | 3.69 mm |
+
+DRC holds 5.6 mm and 3.6 mm on each layer (`hardware/BREAD_Slice.kicad_dru`, net
+classes ISO1 to ISO4). The isolation is for measurement, to break ground loops
+between probes. It is not a safety barrier: keep mains and other hazardous voltages
+off the probes. Clean the flux from under and around each module after soldering;
+Atlas Scientific warns that residue spoils the readings.
 
 **12 V input.** The board has no reverse-polarity diode or bulk capacitor
 on +12V, like the Slice template; +12V feeds only the buck (C1, 22 µF). D2,
@@ -138,7 +141,7 @@ with no internal pull-up, as [Slice firmware](https://github.com/feastorg/bread-
 requires of a G3 board.
 
 The design notes in [docs/README.md](docs/README.md) describe the
-isolator, the power switch and the layer stack.
+isolator, the module enable and the layer stack.
 
 ---
 

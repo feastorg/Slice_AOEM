@@ -594,6 +594,82 @@
         "via_diameter": 0.8,
         "via_drill": 0.4,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "ISO1",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "ISO2",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "ISO3",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "ISO4",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.25,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -601,7 +677,120 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "ISO1",
+        "pattern": "/ISO1_*"
+      },
+      {
+        "netclass": "ISO1",
+        "pattern": "/SCL1_3V3"
+      },
+      {
+        "netclass": "ISO1",
+        "pattern": "/SDA1_3V3"
+      },
+      {
+        "netclass": "ISO1",
+        "pattern": "/ADM3260 I2C Isolator1/VSEL"
+      },
+      {
+        "netclass": "ISO1",
+        "pattern": "/Isolated Atlas OEM Module1/*"
+      },
+      {
+        "netclass": "ISO1",
+        "pattern": "unconnected-(U3-*"
+      },
+      {
+        "netclass": "ISO1",
+        "pattern": "unconnected-(U2-NC-Pad15)"
+      },
+      {
+        "netclass": "ISO2",
+        "pattern": "/ISO2_*"
+      },
+      {
+        "netclass": "ISO2",
+        "pattern": "/SCL2_3V3"
+      },
+      {
+        "netclass": "ISO2",
+        "pattern": "/SDA2_3V3"
+      },
+      {
+        "netclass": "ISO2",
+        "pattern": "/ADM3260 I2C Isolator2/VSEL"
+      },
+      {
+        "netclass": "ISO2",
+        "pattern": "/Isolated Atlas OEM Module2/*"
+      },
+      {
+        "netclass": "ISO2",
+        "pattern": "unconnected-(U5-*"
+      },
+      {
+        "netclass": "ISO2",
+        "pattern": "unconnected-(U4-NC-Pad15)"
+      },
+      {
+        "netclass": "ISO3",
+        "pattern": "/ISO3_*"
+      },
+      {
+        "netclass": "ISO3",
+        "pattern": "/SCL3_3V3"
+      },
+      {
+        "netclass": "ISO3",
+        "pattern": "/SDA3_3V3"
+      },
+      {
+        "netclass": "ISO3",
+        "pattern": "/ADM3260 I2C Isolator3/VSEL"
+      },
+      {
+        "netclass": "ISO3",
+        "pattern": "/Isolated Atlas OEM Module3/*"
+      },
+      {
+        "netclass": "ISO3",
+        "pattern": "unconnected-(U7-*"
+      },
+      {
+        "netclass": "ISO3",
+        "pattern": "unconnected-(U6-NC-Pad15)"
+      },
+      {
+        "netclass": "ISO4",
+        "pattern": "/ISO4_*"
+      },
+      {
+        "netclass": "ISO4",
+        "pattern": "/SCL4_3V3"
+      },
+      {
+        "netclass": "ISO4",
+        "pattern": "/SDA4_3V3"
+      },
+      {
+        "netclass": "ISO4",
+        "pattern": "/ADM3260 I2C Isolator4/VSEL"
+      },
+      {
+        "netclass": "ISO4",
+        "pattern": "/Isolated Atlas OEM Module4/*"
+      },
+      {
+        "netclass": "ISO4",
+        "pattern": "unconnected-(U9-*"
+      },
+      {
+        "netclass": "ISO4",
+        "pattern": "unconnected-(U8-NC-Pad15)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

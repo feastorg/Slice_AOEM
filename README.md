@@ -3,7 +3,7 @@
 AOEM carries up to four Atlas Scientific OEM modules (pH, DO, EC or ORP;
 U3, U5, U7, U9) for water-quality experiments. Each module sits behind
 its own ADM3260 isolator (U2, U4, U6, U8), which passes I2C across the
-barrier and powers the module from an isolated 3.9 V supply (nets
+barrier and powers the module from an isolated 3.5 V supply (nets
 ISO1_3V3 to ISO4_3V3). Each module has two SMA probe jacks on the front
 edge. The isolators' I2C side joins either the slot bus or the Nano's
 software I2C (JP1, JP2; see Use).
@@ -63,28 +63,18 @@ isolated side.
   other end: go by the large one. These three modules have 10 pins and the land has 12 pads: line up
   the pin 1 end, and the last two pads (PRB3 and PRB4, for the second jack) stay empty. I have not
   checked the DO module: compare its datasheet with the land before fitting one. A module turned by 180° also fits, at the
-  same end, but wrongly: its GND pin then lies on SDA, its SCL pin on the 3.9 V supply and its SDA pin on
+  same end, but wrongly: its GND pin then lies on SDA, its SCL pin on the 3.5 V supply and its SDA pin on
   GND. It cannot work, and it is fed through its I2C pins, for which Atlas Scientific gives no
   rating. Do not power it: turn it first, and do not trust one that has been powered that way.
-- Tested: no bench records. Measure on the first board: each module's supply off
-  and on, that the I2C bus stays free while modules are off, and +5V while all
-  four start.
-- Not confirmed: I have not read the ADM3260 datasheet. The isolator is wired as
-  in the circuit Atlas Scientific prints in its OEM datasheets (pH OEM V3.7, page
-  24): supply always on, PDIS as the enable, 10 µF at the input and the same
-  output capacitors. The default is the opposite: Atlas Scientific pulls EN up, so
-  its module starts on; this board pulls EN down, so a module stays off until the
-  firmware asks. Check four things in the ADM3260 datasheet before ordering:
-  - its pinout: Atlas Scientific's drawing prints no pin numbers. Ours come from
-    our library's symbol; JLC's symbol for C208558 has the same 20 pins;
-  - with PDIS high, its bus-side SCL2 and SDA2 release the bus, so a module that
-    is off does not block the others;
-  - its output current. The EC module needs the most: at full reading 26 mA at
-    3.3 V, so about 30 mA at 3.94 V by interpolation. The pull-ups add 1.7 mA:
-    about 32 mA, or 125 mW. Its relative, the ADuM5010, is rated 30 mA, which the
-    EC module passes only near 50,000 µS and above. Atlas Scientific's circuit runs
-    it at the same voltage;
-  - its isolation rating. I claim none for the board (see Isolation).
+- Tested: no bench records. The first board must show: each module's supply off and on, and under
+  load; that the I2C bus stays free while modules are off; that a real module reads the isolated
+  side's low level; the EC module's current; the isolators' temperature; +5V while all four start.
+  The steps are in [docs/testing.md](docs/testing.md).
+- The isolator is checked against its datasheet (ADM3260, Rev. G): the pinout matches, and a module
+  that is off leaves the I2C bus free, because the isolator holds its bus side high until both of
+  its supplies are up (page 16). The circuit is the one Atlas Scientific prints in its OEM
+  datasheets (pH OEM V3.7, page 24), with two differences: a lower module supply (see Module power),
+  and modules that stay off until the firmware asks.
 - INT: each module's interrupt pin is left open, as Atlas Scientific asks when it
   is not used, so nothing but the isolator joins the two sides. Firmware reads the
   module's "new reading available" register instead
@@ -120,15 +110,52 @@ PDIS pin low; R31 to R34 (100k) pull PDIS to +5V when it is off. The isolators
 stay powered from +5V, so their I2C pins never see the 5 V pull-ups with the
 chip's supply off.
 
-Four isolators starting together can draw about 1.1 A from +5V for a moment (the
-ADuM5010's typical short-circuit input is 0.28 A at 5 V). Power
-the board from 12 V, not from the Nano's USB, whenever modules are on, and let the
-firmware start them one at a time.
+Four isolators starting together can draw about 1.1 A from +5V for a moment (0.28 A each at 5 V,
+datasheet Figure 8). Power the board from 12 V, not from the Nano's USB, whenever modules are on, and
+let the firmware start them one at a time.
 
-The module supply is set by 22k over 10k: 3.94 V if the ADM3260 has the 1.23 V
-reference of the ADuM5010. Atlas Scientific's EC circuit uses 10k over 4.7k and
-gives 3.9 V for it, 2 % below this ratio. The modules take 3.3 V (pH, ORP) or 3.0 V
-(EC) to 5.5 V.
+The module supply is set by 20k over 11.0k: 3.47 V from the isolator's 1.23 V reference, 3.42 to
+3.51 V with 1 % resistors. The datasheet gives no tolerance for the reference, and up to 3 % of change
+with the load. The modules take 3.3 V (pH) or 3.0 V (ORP, EC) to 5.5 V. Atlas Scientific's EC circuit
+runs at 3.9 V. This board runs lower because the EC module then draws less, and because the datasheet
+specifies the isolator's 30 mA only from 3 to 3.6 V and above 4.5 V. The voltage itself may be set from
+3.15 to 5.25 V.
+
+The lower supply costs margin on the isolated I2C lines. The isolator's low level there is up to 0.85 V
+(datasheet, at 0.5 mA; the pull-ups here give 0.6 mA). If a module takes 0.3 x VCC as low, that is 1.03 V
+at the lowest supply (3.42 V): 0.18 V of margin, where 3.94 V nominal had 0.33 V. Atlas Scientific
+prints no threshold, so [docs/testing.md](docs/testing.md) checks it with a real module.
+
+**EC module: with a K 1.0 probe stay below 50,000 µS until the supply current is measured. With
+another probe multiply by its K: 5,000 µS for K 0.1. Do not short the probe: the module then draws
+its maximum.** The isolator's output is rated for 30 mA, and that is also its absolute maximum. It includes
+the isolator's own 2 to 3.2 mA and the pull-ups' 1.2 mA (datasheet table 13, note 2):
+
+| Conductivity, K 1.0 | EC module at 3.47 V | Total, typical | Total, highest |
+| --- | --- | --- | --- |
+| 20,000 µS | 24.1 mA | 26.8 mA | 28.6 mA |
+| 50,000 µS (seawater) | 25.6 mA | 28.3 mA | 30.1 mA |
+| Atlas Scientific's maximum | 27.1 mA | 29.8 mA | 31.6 mA |
+
+The module's figures are Atlas Scientific's for 3.3 V and 5 V, interpolated. Its datasheet names no probe for
+them; I take them as K 1.0, the module's default. A pH or ORP module draws about 4 mA.
+
+**To take an EC module further,** solder 180k (1 %, 0603) by hand on top of that channel's
+20k resistor:
+
+| Module | Resistor |
+| --- | --- |
+| 1 (U3) | R3 |
+| 2 (U5) | R9 |
+| 3 (U7) | R15 |
+| 4 (U9) | R21 |
+
+The channel then gives 3.24 V (3.20 to 3.28 V). The EC module needs 3.0 V, and the total is 28.2 mA
+typical and 29.8 mA at the highest. That extends Atlas Scientific's figures below 3.3 V. If the module's
+maximum stays at 26 mA, the total is 30.2 mA. So measure the current on this channel too, and stop at
+25 mA. The low-level margin drops to 0.11 V, so do the low-level check in
+docs/testing.md on this channel too. **Never fit a pH module there: it needs 3.3 V.** Write "EC ONLY 3.24 V"
+with a permanent marker on the bare board beside the module and beside its "PROBE" jack.
 
 **Isolation.** Each module, its two jacks and their outer contacts float on their
 own ground. No copper of one side lies over copper of the other on any layer, so the
@@ -145,7 +172,14 @@ DRC holds 5.6 mm and 3.6 mm on each layer (`hardware/BREAD_Slice.kicad_dru`, net
 classes ISO1 to ISO4). The rules do not cover unplated holes or copper on different
 layers: check those by hand after a layout change. The isolation is for measurement, to break ground loops
 between probes. It is not a safety barrier: keep mains and other hazardous voltages
-off the probes. Clean the flux from under and around each module after soldering;
+off the probes. The isolator itself is rated for 2500 V rms for one minute and 600 V peak of working
+voltage. Its body has 5.1 mm of creepage, and its datasheet gives 5.5 mm of clearance in the plane of the
+board: the 5.69 mm above keeps that too. I have not tested the board, so I claim no rating for it.
+
+**Radio noise.** The isolators switch at 125 MHz. Their datasheet recommends a grounded enclosure,
+and a printed case is not one. I have not measured the emissions.
+
+**Cleaning.** Clean the flux from under and around each module after soldering;
 Atlas Scientific warns that residue spoils the readings.
 
 The 5 V buck starts at about 7.6 V on the bus (8.1 V at most) and stops at about 6.7 V (7.4 V at

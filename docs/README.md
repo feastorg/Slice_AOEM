@@ -28,7 +28,7 @@ The schematic contains several key components and sections:
    - **Connections**:
      - **Primary Side (SCL2, SDA2)**: These lines connect to the I2C bus of the non-isolated side.
      - **Secondary Side (SCL1, SDA1)**: These lines connect to the isolated I2C bus.
-     - **Power**: The chip is powered from +5V on the primary side, always on, and makes 3.9 V (ISOx_3V3) on the secondary side. Decoupling follows Atlas Scientific's circuit: 10 µF at the input, two 10 µF and two 100 nF at the output.
+     - **Power**: The chip is powered from +5V on the primary side, always on, and makes 3.5 V (ISOx_3V3) on the secondary side. Decoupling follows Atlas Scientific's circuit: 10 µF at the input, two 10 µF and two 100 nF at the output.
 
 2. **Module Enable (Q2, Q5, Q8, Q11)**
 
@@ -57,7 +57,7 @@ The arrangement of layers is crucial for signal integrity, power distribution, a
    | Layer | Main side | Each module's isolated side |
    | --- | --- | --- |
    | In1.Cu | +5V | its own ground (ISOx_GND) |
-   | In2.Cu | GND | its own 3.9 V supply (ISOx_3V3) |
+   | In2.Cu | GND | its own 3.5 V supply (ISOx_3V3) |
 
    Under the jacks, both inner layers carry the outer contacts (REF_1 and REF_2) instead.
 

@@ -118,12 +118,13 @@ The module supply is set by 20k over 11.0k: 3.47 V from the isolator's 1.23 V re
 3.51 V with 1 % resistors. The datasheet gives no tolerance for the reference, and up to 3 % of change
 with the load. The modules take 3.3 V (pH) or 3.0 V (ORP, EC) to 5.5 V. Atlas Scientific's EC circuit
 runs at 3.9 V. This board runs lower because the EC module then draws less, and because the datasheet
-specifies the isolator's output only from 3 to 3.6 V and above 4.5 V.
+specifies the isolator's 30 mA only from 3 to 3.6 V and above 4.5 V. The voltage itself may be set from
+3.15 to 5.25 V.
 
-The lower supply costs margin on the isolated I2C lines. The isolator's low level there is up to 0.9 V. If
-a module takes 0.3 x VCC as low, that is 1.03 V at the lowest supply (3.42 V): 0.13 V of margin, where
-3.94 V nominal had 0.28 V. Atlas Scientific prints no threshold, so
-[docs/testing.md](docs/testing.md) checks it with a real module.
+The lower supply costs margin on the isolated I2C lines. The isolator's low level there is up to 0.85 V
+(datasheet, at 0.5 mA; the pull-ups here give 0.6 mA). If a module takes 0.3 x VCC as low, that is 1.03 V
+at the lowest supply (3.42 V): 0.18 V of margin, where 3.94 V nominal had 0.33 V. Atlas Scientific
+prints no threshold, so [docs/testing.md](docs/testing.md) checks it with a real module.
 
 **EC module: with a K 1.0 probe stay below 50,000 µS until the supply current is measured. With
 another probe multiply by its K: 5,000 µS for K 0.1. Do not short the probe: the module then draws
@@ -139,7 +140,7 @@ the isolator's own 2 to 3.2 mA and the pull-ups' 1.2 mA (datasheet table 13, not
 The module's figures are Atlas Scientific's for 3.3 V and 5 V, interpolated. Its datasheet names no probe for
 them; I take them as K 1.0, the module's default. A pH or ORP module draws about 4 mA.
 
-**To use an EC module in any solution,** solder 180k (1 %, 0603) by hand on top of that channel's
+**To take an EC module further,** solder 180k (1 %, 0603) by hand on top of that channel's
 20k resistor:
 
 | Module | Resistor |
@@ -150,7 +151,9 @@ them; I take them as K 1.0, the module's default. A pH or ORP module draws about
 | 4 (U9) | R21 |
 
 The channel then gives 3.24 V (3.20 to 3.28 V). The EC module needs 3.0 V, and the total is 28.2 mA
-typical and 29.8 mA at the highest. The low-level margin drops to 0.06 V, so do the low-level check in
+typical and 29.8 mA at the highest. That extends Atlas Scientific's figures below 3.3 V. If the module's
+maximum stays at 26 mA, the total is 30.2 mA. So measure the current on this channel too, and stop at
+25 mA. The low-level margin drops to 0.11 V, so do the low-level check in
 docs/testing.md on this channel too. **Never fit a pH module there: it needs 3.3 V.** Write "EC ONLY 3.24 V"
 with a permanent marker on the bare board beside the module and beside its "PROBE" jack.
 

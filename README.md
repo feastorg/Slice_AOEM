@@ -57,24 +57,23 @@ isolated side.
   OEM-pH for each module; buy the module each channel is for. JLC had 73 of the
   isolator (ADM3260ARSZ, C208558, four per board) on 2026-12-23: check its stock
   before ordering.
-- **Fit each module with its pin 1 at the "PIN 1 SDA" mark.** The mark is beside the pad and stays
-  visible. On the pH, ORP and EC modules pin 1 is SDA, at the end with the large square chip that sits
-  at 45°, as the outline inside the pads shows. The EC module has a second, smaller chip at 45° at the
-  other end: go by the large one. These three modules have 10 pins and the land has 12 pads: line up
-  the pin 1 end, and the last two pads (PRB3 and PRB4, for the second jack) stay empty. I have not
-  checked the DO module: compare its datasheet with the land before fitting one. A module turned by 180° also fits, at the
-  same end, but wrongly: its GND pin then lies on SDA, its SCL pin on the 3.5 V supply and its SDA pin on
-  GND. It cannot work, and it is fed through its I2C pins, for which Atlas Scientific gives no
-  rating. Do not power it: turn it first, and do not trust one that has been powered that way.
+- **Fit each module with its pin 1 at the "PIN 1 SDA" mark.** The mark is beside the pad and stays visible.
+  On the pH, ORP, EC and DO modules pin 1 is SDA, at the end with the large square chip that sits at 45°, as
+  the outline inside the pads shows. The EC module has a second, smaller chip at 45° at the other end: go by
+  the large one. All four kinds have 10 pins and the land has 12 pads: line up the pin 1 end, and the last
+  two pads (PRB3 and PRB4, for the second jack) stay empty. A module turned by 180° also fits, at the same
+  end, but wrongly: its GND pin then lies on SDA, its SCL pin on the 3.5 V supply and its SDA pin on GND. It
+  cannot work, and it is fed through its I2C pins, for which Atlas Scientific gives no rating. Do not power
+  it: turn it first, and do not trust one that has been powered that way.
 - Tested: no bench records. The first board must show: each module's supply off and on, and under
   load; that the I2C bus stays free while modules are off; that a real module reads the isolated
   side's low level; the EC module's current; the isolators' temperature; +5V while all four start.
   The steps are in [docs/testing.md](docs/testing.md).
-- The isolator is checked against its datasheet (ADM3260, Rev. G): the pinout matches, and a module
-  that is off leaves the I2C bus free, because the isolator holds its bus side high until both of
-  its supplies are up (page 16). The circuit is the one Atlas Scientific prints in its OEM
-  datasheets (pH OEM V3.7, page 24), with two differences: a lower module supply (see Module power),
-  and modules that stay off until the firmware asks.
+- The isolator is checked against its datasheet (ADM3260, Rev. G): the pinout matches, and a module that is
+  off leaves the I2C bus free, because the isolator holds its bus side high until both of its supplies are
+  up (page 16). The circuit is the one Atlas Scientific prints in its OEM datasheets (pH OEM V4.7, page 30),
+  with two differences: a lower module supply (see Module power), and modules that stay off until the
+  firmware asks.
 - INT: each module's interrupt pin is left open, as Atlas Scientific asks when it
   is not used, so nothing but the isolator joins the two sides. Firmware reads the
   module's "new reading available" register instead
@@ -97,11 +96,10 @@ line up to +5V through 1.18 kΩ (4.3 mA when low), which would lift a 3.3 V
 controller's pins. The 4.3 mA is also above the 3 mA that standard I2C parts are
 specified to sink: check the bus's low level with every part that shares it.
 
-All four isolators share SCL_5V and SDA_5V, so the four modules need
-different I2C addresses. The factory addresses are 0x64 (EC), 0x65 (pH) and
-0x66 (ORP). I have not checked the DO module's address, pinout or supply range
-against its datasheet. To give two modules of one kind different addresses, power them
-one at a time.
+All four isolators share SCL_5V and SDA_5V, so the four modules need different
+I2C addresses. The factory addresses are 0x64 (EC), 0x65 (pH), 0x66 (ORP) and
+0x67 (DO). To give two modules of one kind different addresses, power them one
+at a time.
 
 **Module power (EN1 to EN4).** HIGH turns a module's isolated supply on, LOW turns
 it off. R27 to R30 (100k) hold EN low, so every module stays off until firmware
@@ -114,12 +112,12 @@ Four isolators starting together can draw about 1.1 A from +5V for a moment (0.2
 datasheet Figure 8). Power the board from 12 V, not from the Nano's USB, whenever modules are on, and
 let the firmware start them one at a time.
 
-The module supply is set by 20k over 11.0k: 3.47 V from the isolator's 1.23 V reference, 3.42 to
-3.51 V with 1 % resistors. The datasheet gives no tolerance for the reference, and up to 3 % of change
-with the load. The modules take 3.3 V (pH) or 3.0 V (ORP, EC) to 5.5 V. Atlas Scientific's EC circuit
-runs at 3.9 V. This board runs lower because the EC module then draws less, and because the datasheet
-specifies the isolator's 30 mA only from 3 to 3.6 V and above 4.5 V. The voltage itself may be set from
-3.15 to 5.25 V.
+The module supply is set by 20k over 11.0k: 3.47 V from the isolator's 1.23 V reference, 3.42 to 3.51 V with
+1 % resistors. The datasheet gives no tolerance for the reference, and up to 3 % of change with the load.
+The modules take 3.0 to 5.5 V by their current datasheets (pH V4.7, ORP V3.3, EC V3.4, DO V3.5); the pH V3.7
+of 2020 still asked for 3.3 V. Atlas Scientific's EC circuit runs at 3.9 V. This board runs lower because
+the EC module then draws less, and because the datasheet specifies the isolator's 30 mA only from 3 to 3.6 V
+and above 4.5 V. The voltage itself may be set from 3.15 to 5.25 V.
 
 The lower supply costs margin on the isolated I2C lines. The isolator's low level there is up to 0.85 V
 (datasheet, at 0.5 mA; the pull-ups here give 0.6 mA). If a module takes 0.3 x VCC as low, that is 1.03 V
@@ -137,8 +135,9 @@ the isolator's own 2 to 3.2 mA and the pull-ups' 1.2 mA (datasheet table 13, not
 | 50,000 µS (seawater) | 25.6 mA | 28.3 mA | 30.1 mA |
 | Atlas Scientific's maximum | 27.1 mA | 29.8 mA | 31.6 mA |
 
-The module's figures are Atlas Scientific's for 3.3 V and 5 V, interpolated. Its datasheet names no probe for
-them; I take them as K 1.0, the module's default. A pH or ORP module draws about 4 mA.
+The module's figures are Atlas Scientific's for 3.3 V and 5 V, interpolated. Its datasheet names no probe
+for them; I take them as K 1.0, the module's default. A pH or ORP module draws about 4 mA, a DO module about
+2.5 mA.
 
 **To take an EC module further,** solder 180k (1 %, 0603) by hand on top of that channel's
 20k resistor:
@@ -150,12 +149,13 @@ them; I take them as K 1.0, the module's default. A pH or ORP module draws about
 | 3 (U7) | R15 |
 | 4 (U9) | R21 |
 
-The channel then gives 3.24 V (3.20 to 3.28 V). The EC module needs 3.0 V, and the total is 28.2 mA
-typical and 29.8 mA at the highest. That extends Atlas Scientific's figures below 3.3 V. If the module's
-maximum stays at 26 mA, the total is 30.2 mA. So measure the current on this channel too, and stop at
-25 mA. The low-level margin drops to 0.11 V, so do the low-level check in
-docs/testing.md on this channel too. **Never fit a pH module there: it needs 3.3 V.** Write "EC ONLY 3.24 V"
-with a permanent marker on the bare board beside the module and beside its "PROBE" jack.
+The channel then gives 3.24 V (3.20 to 3.28 V). The EC module needs 3.0 V, and the total is 28.2 mA typical
+and 29.8 mA at the highest. That extends Atlas Scientific's figures below 3.3 V. If the module's maximum
+stays at 26 mA, the total is 30.2 mA. So measure the current on this channel too, and stop at 25 mA. The
+low-level margin drops to 0.11 V, so do the low-level check in docs/testing.md on this channel too. **Never
+fit a pH module there:** its datasheet asked for 3.3 V before it said 3.0 V, and I have not tested one at
+3.24 V. Write "EC ONLY 3.24 V" with a permanent marker on the bare board beside the module and beside its
+"PROBE" jack.
 
 **Isolation.** Each module, its two jacks and their outer contacts float on their
 own ground. No copper of one side lies over copper of the other on any layer, so the
@@ -180,7 +180,8 @@ board: the 5.69 mm above keeps that too. I have not tested the board, so I claim
 and a printed case is not one. I have not measured the emissions.
 
 **Cleaning.** Clean the flux from under and around each module after soldering;
-Atlas Scientific warns that residue spoils the readings.
+Atlas Scientific warns that residue spoils the readings. It also warns that humidity
+above 65 % can affect the pH readings (pH OEM V4.7, page 37).
 
 The 5 V buck starts at about 7.6 V on the bus (8.1 V at most) and stops at about 6.7 V (7.4 V at
 most), so it stays off while only USB feeds the Slice. USB still puts about 4 V on the bus of an
@@ -202,14 +203,15 @@ fifth pin (PRB2), the return of the probe signal:
 | "REG." (centre pad to pad 3) | outer contact of the first jack (REF_1) | a probe on one coaxial cable |
 | "SPLIT" (centre pad to pad 1) | centre of the second jack (SIG_2) | a probe whose return has a cable of its own |
 
-**Bridge one side before the first reading.** All four are open as supplied. PRB2 and the first
-jack's outer contact then go nowhere, and the module reads wrong without
-reporting an error. For a pH, ORP or EC probe on one cable, bridge "REG." and use the
-first jack ("M1 PROBE" to "M4 PROBE"): Atlas Scientific connects pin 4 to the
-connector's centre and pin 5 to its outer contact (pH OEM V3.7, pages 25 and 26).
+**Bridge one side before the first reading.** All four are open as supplied. PRB2 and the first jack's outer
+contact then go nowhere, and the module reads wrong without reporting an error. For a pH, ORP, EC or DO
+probe on one cable, bridge "REG." and use the first jack ("M1 PROBE" to "M4 PROBE"): Atlas Scientific
+connects pin 4 to the connector's centre and pin 5 to its outer contact (pH OEM V4.7, pages 33 and 34).
 Never bridge both sides.
 
-Firmware: none yet.
+Firmware: `firmware/` holds a test sketch for the bench. It switches the module supplies, scans the I2C bus
+and reads a pH, an ORP, an EC and a DO module at their factory addresses; [Testing](docs/testing.md) uses
+it. It uses the slot bus only, not D6 and D7, it does no calibration, and it has not run on hardware.
 
 **D2 is the stack's e-stop.** Never make it an output and never switch its pull-up on: U10 keeps
 such a sketch from holding the other Slices at run, but this Slice would no longer see a stop.

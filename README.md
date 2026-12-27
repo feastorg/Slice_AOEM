@@ -67,9 +67,9 @@ isolated side.
   GND. It cannot work, and it is fed through its I2C pins, for which Atlas Scientific gives no
   rating. Do not power it: turn it first, and do not trust one that has been powered that way.
 - Tested: no bench records. The first board must show: each module's supply off and on, and under
-  load; that the I2C bus stays free while modules are off; the isolated side's low level; the
-  isolators' temperature; +5V while all four start. The steps are in
-  [docs/testing.md](docs/testing.md).
+  load; that the I2C bus stays free while modules are off; that a real module reads the isolated
+  side's low level; the EC module's current; the isolators' temperature; +5V while all four start.
+  The steps are in [docs/testing.md](docs/testing.md).
 - The isolator is checked against its datasheet (ADM3260, Rev. G): the pinout matches, and a module
   that is off leaves the I2C bus free, because the isolator holds its bus side high until both of
   its supplies are up (page 16). The circuit is the one Atlas Scientific prints in its OEM
@@ -117,20 +117,42 @@ let the firmware start them one at a time.
 The module supply is set by 20k over 11.0k: 3.47 V from the isolator's 1.23 V reference, 3.42 to
 3.51 V with 1 % resistors. The datasheet gives no tolerance for the reference, and up to 3 % of change
 with the load. The modules take 3.3 V (pH) or 3.0 V (ORP, EC) to 5.5 V. Atlas Scientific's EC circuit
-runs at 3.9 V. This board runs lower because the EC module then draws less.
+runs at 3.9 V. This board runs lower because the EC module then draws less, and because the datasheet
+specifies the isolator's output only from 3 to 3.6 V and above 4.5 V.
 
-**EC module: stay below 50,000 µS until the supply current is measured.** The isolator's output
-is rated for 30 mA, and that is also its absolute maximum. It includes the isolator's own 2 to 3.2 mA
-and the pull-ups' 1.2 mA:
+The lower supply costs margin on the isolated I2C lines. The isolator's low level there is up to 0.9 V. If
+a module takes 0.3 x VCC as low, that is 1.03 V at the lowest supply (3.42 V): 0.13 V of margin, where
+3.94 V nominal had 0.28 V. Atlas Scientific prints no threshold, so
+[docs/testing.md](docs/testing.md) checks it with a real module.
 
-| Conductivity | EC module at 3.47 V | Total, typical | Total, highest |
+**EC module: with a K 1.0 probe stay below 50,000 µS until the supply current is measured. With
+another probe multiply by its K: 5,000 µS for K 0.1. Do not short the probe: the module then draws
+its maximum.** The isolator's output is rated for 30 mA, and that is also its absolute maximum. It includes
+the isolator's own 2 to 3.2 mA and the pull-ups' 1.2 mA (datasheet table 13, note 2):
+
+| Conductivity, K 1.0 | EC module at 3.47 V | Total, typical | Total, highest |
 | --- | --- | --- | --- |
 | 20,000 µS | 24.1 mA | 26.8 mA | 28.6 mA |
 | 50,000 µS (seawater) | 25.6 mA | 28.3 mA | 30.1 mA |
 | Atlas Scientific's maximum | 27.1 mA | 29.8 mA | 31.6 mA |
 
-The module's figures are Atlas Scientific's for 3.3 V and 5 V, interpolated. A pH or ORP module
-draws about 4 mA.
+The module's figures are Atlas Scientific's for 3.3 V and 5 V, interpolated. Its datasheet names no probe for
+them; I take them as K 1.0, the module's default. A pH or ORP module draws about 4 mA.
+
+**To use an EC module in any solution,** solder 180k (1 %, 0603) by hand on top of that channel's
+20k resistor:
+
+| Module | Resistor |
+| --- | --- |
+| 1 (U3) | R3 |
+| 2 (U5) | R9 |
+| 3 (U7) | R15 |
+| 4 (U9) | R21 |
+
+The channel then gives 3.24 V (3.20 to 3.28 V). The EC module needs 3.0 V, and the total is 28.2 mA
+typical and 29.8 mA at the highest. The low-level margin drops to 0.06 V, so do the low-level check in
+docs/testing.md on this channel too. **Never fit a pH module there: it needs 3.3 V.** Write "EC ONLY 3.24 V"
+with a permanent marker on the bare board beside the module and beside its "PROBE" jack.
 
 **Isolation.** Each module, its two jacks and their outer contacts float on their
 own ground. No copper of one side lies over copper of the other on any layer, so the
@@ -148,7 +170,8 @@ classes ISO1 to ISO4). The rules do not cover unplated holes or copper on differ
 layers: check those by hand after a layout change. The isolation is for measurement, to break ground loops
 between probes. It is not a safety barrier: keep mains and other hazardous voltages
 off the probes. The isolator itself is rated for 2500 V rms for one minute and 600 V peak of working
-voltage, with 5.1 mm of creepage. I have not tested the board, so I claim none of this for it.
+voltage. Its body has 5.1 mm of creepage, and its datasheet gives 5.5 mm of clearance in the plane of the
+board: the 5.69 mm above keeps that too. I have not tested the board, so I claim no rating for it.
 
 **Radio noise.** The isolators switch at 125 MHz. Their datasheet recommends a grounded enclosure,
 and a printed case is not one. I have not measured the emissions.
